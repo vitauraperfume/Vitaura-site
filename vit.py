@@ -3,6 +3,8 @@ import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONTS = os.path.join(ROOT, 'fonts')
+if not os.path.isdir(FONTS):
+    FONTS = os.path.dirname(os.path.abspath(__file__))
 GOLD = (217, 187, 124); CREAM = (243, 236, 224); MINT = (166, 224, 198)
 def fnt(name, size): return ImageFont.truetype(os.path.join(FONTS, name), size)
 SER, SERI, SERB, SANS, SANSB = 'DejaVuSerif.ttf', 'DejaVuSerif-Italic.ttf', 'DejaVuSerif-Bold.ttf', 'DejaVuSans.ttf', 'DejaVuSans-Bold.ttf'

@@ -67,16 +67,18 @@
     button,input,textarea,select { font:inherit; }
     :focus-visible { outline:2px solid var(--gold); outline-offset:4px; }
     .wrap { width:min(1120px,calc(100% - 40px)); margin-inline:auto; }
-    .top { position:sticky; top:0; z-index:30; background:color-mix(in srgb,var(--bg) 92%,transparent); border-bottom:1px solid var(--line); backdrop-filter:blur(14px); }
+    .top { position:sticky; top:0; z-index:30; background:color-mix(in srgb,var(--bg) 94%,transparent); border-bottom:1px solid var(--line); backdrop-filter:blur(18px); }
     .bar { height:74px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
     .logo { font:600 21px/1 var(--serif); letter-spacing:.48em; text-decoration:none; color:var(--gold); }
     nav { display:flex; align-items:center; gap:30px; }
-    nav a { color:var(--muted); text-decoration:none; font-size:12px; letter-spacing:.16em; text-transform:uppercase; transition:.2s color; }
+    nav a { position:relative; color:var(--muted); text-decoration:none; font-size:12px; letter-spacing:.16em; text-transform:uppercase; transition:.2s color; }
+    nav a::after { content:""; position:absolute; left:0; right:100%; bottom:-9px; height:1px; background:var(--gold); transition:right .25s ease; }
+    nav a:hover::after { right:0; }
     nav a:hover { color:var(--gold); }
     .actions { display:flex; align-items:center; gap:10px; }
     .theme { width:40px; height:40px; border:1px solid var(--line); border-radius:50%; background:transparent; color:var(--fg); cursor:pointer; }
     .btn {
-      display:inline-flex; min-height:48px; align-items:center; justify-content:center; border-radius:2px;
+      display:inline-flex; min-height:48px; align-items:center; justify-content:center; border-radius:0;
       border:1px solid transparent; background:linear-gradient(135deg,#ecd9a4,#b8934a); color:#1a1409;
       padding:13px 28px; text-decoration:none; font:600 12px/1.2 var(--sans); letter-spacing:.16em;
       text-transform:uppercase; transition:transform .2s,box-shadow .2s;
@@ -85,22 +87,22 @@
     .btn:hover { transform:translateY(-2px); box-shadow:0 14px 28px -16px var(--gold); }
     .btn-sm { min-height:40px; padding:10px 18px; }
     .ghost { display:inline-flex; align-items:center; min-height:48px; text-decoration:none; border-bottom:1px solid var(--gold); font-size:12px; letter-spacing:.16em; text-transform:uppercase; }
-    .hero { display:grid; grid-template-columns:.92fr 1.08fr; gap:clamp(36px,7vw,90px); align-items:center; min-height:680px; padding:64px 0 88px; }
+    .hero { display:grid; grid-template-columns:.92fr 1.08fr; gap:clamp(36px,7vw,90px); align-items:center; min-height:620px; padding:56px 0 72px; }
     .eyebrow { margin:0 0 18px; color:var(--gold); font-size:12px; font-weight:600; letter-spacing:.22em; text-transform:uppercase; }
-    h1 { max-width:8em; margin:0 0 24px; font:500 clamp(58px,8vw,104px)/.88 var(--serif); letter-spacing:-.035em; }
+    h1 { max-width:8em; margin:0 0 24px; font:500 clamp(58px,8vw,104px)/.88 var(--serif); letter-spacing:-.045em; text-wrap:balance; }
     .lede { max-width:32em; margin:0 0 34px; color:var(--muted); font-size:19px; }
     .cta { display:flex; align-items:center; flex-wrap:wrap; gap:20px 28px; }
     .hero-media { display:grid; grid-template-columns:1fr 1fr; gap:18px; align-items:start; }
     .hero-media figure { margin:0; }
     .hero-media figure:last-child { margin-top:74px; }
-    .hero-media img { width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:3px; outline:1px solid var(--line); outline-offset:8px; }
+    .hero-media img { width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:0; outline:1px solid var(--line); outline-offset:7px; }
     .hero-media .auris { object-position:center; }
     figcaption { margin-top:18px; color:var(--gold); font:600 13px/1.2 var(--serif); letter-spacing:.28em; text-align:center; text-transform:uppercase; }
     .facts { border-block:1px solid var(--line); }
     .facts-grid { display:grid; grid-template-columns:repeat(3,1fr); }
     .fact { min-height:132px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:24px; }
     .fact + .fact { border-left:1px solid var(--line); }
-    .fact strong { font:500 24px/1.15 var(--serif); }
+    .fact strong { font:500 24px/1.15 var(--serif); letter-spacing:-.01em; }
     .fact span { margin-top:5px; color:var(--muted); font-size:14px; }
     section { padding:clamp(72px,9vw,120px) 0; }
     h2 { margin:0 0 28px; font:500 clamp(40px,5vw,62px)/1 var(--serif); }
@@ -109,7 +111,7 @@
     .story-copy > p { color:var(--muted); }
     .story-copy .pullquote { max-width:28em; margin:0 0 24px; color:var(--fg); font:italic 500 clamp(26px,3vw,34px)/1.25 var(--serif); }
     .story-image { margin:0; }
-    .story-image img { width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:3px; outline:1px solid var(--line); outline-offset:8px; }
+    .story-image img { width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:0; outline:1px solid var(--line); outline-offset:7px; }
     .names { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:30px; }
     .name-card { border:1px solid var(--line); padding:22px; }
     .name-card strong { display:block; color:var(--gold); font:500 40px/1 var(--serif); }
@@ -119,7 +121,7 @@
     .values p { margin:0; color:var(--muted); }
     .collection { border-top:1px solid var(--line); background:linear-gradient(180deg,color-mix(in srgb,var(--surface) 38%,transparent),transparent); }
     .product-grid { display:grid; gap:26px; }
-    .product { display:grid; grid-template-columns:1fr 1fr; min-height:610px; border:1px solid var(--line); overflow:hidden; }
+    .product { display:grid; grid-template-columns:1fr 1fr; min-height:610px; border:1px solid var(--line); overflow:hidden; box-shadow:0 24px 60px -54px rgba(0,0,0,.8); }
     .product:nth-child(even) .product-image { order:2; }
     .product-image { background:#0b1712; overflow:hidden; }
     .product-image img { width:100%; height:100%; object-fit:cover; }
@@ -161,6 +163,7 @@
     .social a { display:flex; min-height:64px; flex-direction:column; justify-content:center; border:1px solid var(--line); padding:10px 16px; text-decoration:none; font-size:12px; letter-spacing:.12em; text-transform:uppercase; }
     .social span { color:var(--muted); font-size:13px; letter-spacing:0; text-transform:none; }
     .copyright { margin-top:44px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+    .mobile-order { display:none; }
     .skip { position:absolute; left:-9999px; top:auto; }
     .skip:focus { left:12px; top:12px; z-index:100; background:var(--bg); color:var(--fg); padding:10px; }
     .reveal { opacity:1; transform:none; }
@@ -183,6 +186,15 @@
       .social { margin-top:10px; }
       .values { gap:30px; }
       .film { max-width:620px; }
+      body { padding-bottom:68px; }
+      .mobile-order {
+        position:fixed; left:12px; right:12px; bottom:max(12px,env(safe-area-inset-bottom)); z-index:40;
+        display:flex; min-height:56px; align-items:center; justify-content:space-between;
+        border:1px solid rgba(217,187,124,.45); background:rgba(8,17,14,.96); color:#f5eee1;
+        padding:10px 16px 10px 18px; text-decoration:none; box-shadow:0 14px 34px rgba(0,0,0,.22); backdrop-filter:blur(12px);
+      }
+      .mobile-order span { color:#d0c8ba; font-size:11px; letter-spacing:.14em; text-transform:uppercase; }
+      .mobile-order strong { font:500 22px/1 var(--serif); letter-spacing:.03em; }
     }
     @media (max-width:520px) {
       .bar { height:66px; }
@@ -268,7 +280,7 @@
             </div>
           </div>
           <figure class="story-image reveal">
-            <img src="mariva-box.jpg" alt="MARIVA Eau de Parfum bottle beside its green and cream patterned box" width="800" height="800" loading="lazy">
+            <img src="mariva-box.jpg" alt="MARIVA Eau de Parfum bottle beside its green and cream patterned box" width="800" height="800">
           </figure>
         </div>
         <div class="values reveal">
@@ -299,11 +311,11 @@
     <section class="mood" aria-label="The two signatures">
       <div class="wrap mood-grid">
         <article class="mood-card reveal">
-          <img src="auris-gallery-1.jpg" alt="AURIS Eau de Parfum bottle in soft lavender light" width="800" height="1000" loading="lazy">
+          <img src="auris-gallery-1.jpg" alt="AURIS Eau de Parfum bottle in soft lavender light" width="800" height="1000">
           <div class="mood-copy"><h3>AURIS</h3><p>Warm · radiant · elegant</p></div>
         </article>
         <article class="mood-card reveal">
-          <img src="mariva-bottle.webp" alt="MARIVA Eau de Parfum bottle" width="800" height="1000" loading="lazy">
+          <img src="mariva-bottle.webp" alt="MARIVA Eau de Parfum bottle" width="800" height="1000">
           <div class="mood-copy"><h3>MARIVA</h3><p>Fresh · clean · summery</p></div>
         </article>
       </div>
@@ -314,7 +326,7 @@
         <h2>The collection</h2>
         <div class="product-grid">
           <article class="product au reveal">
-            <div class="product-image"><img src="auris-bottle.jpg" alt="AURIS Eau de Parfum bottle" width="800" height="1000" loading="lazy"></div>
+            <div class="product-image"><img src="auris-bottle.jpg" alt="AURIS Eau de Parfum bottle" width="800" height="1000"></div>
             <div class="product-body">
               <h3 class="product-name">AURIS</h3>
               <p class="product-type">Eau de Parfum · 50ml</p>
@@ -334,7 +346,7 @@
           </article>
 
           <article class="product mariva reveal">
-            <div class="product-image"><img src="mariva-bottle.webp" alt="MARIVA Eau de Parfum bottle" width="800" height="1000" loading="lazy"></div>
+            <div class="product-image"><img src="mariva-bottle.webp" alt="MARIVA Eau de Parfum bottle" width="800" height="1000"></div>
             <div class="product-body">
               <h3 class="product-name">MARIVA</h3>
               <p class="product-type">Eau de Parfum · 50ml</p>
@@ -367,6 +379,11 @@
       </div>
     </section>
   </main>
+
+  <a class="mobile-order" href="https://wa.me/971569566066" target="_blank" rel="noopener" aria-label="Order Vitaura on WhatsApp">
+    <span>Direct ordering</span>
+    <strong>WhatsApp ↗</strong>
+  </a>
 
   <footer>
     <div class="wrap">

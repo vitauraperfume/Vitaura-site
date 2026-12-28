@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="VITAURA monogram">
+  <rect width="64" height="64" fill="#08110e"/>
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#d9bb7c" stroke-width="1" stroke-opacity="0.55"/>
+  <text x="32" y="46" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="40" font-weight="500" fill="#d9bb7c">V</text>
+</svg>

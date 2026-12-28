@@ -4,26 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Vitaura Gallery · Your invisible signature</title>
-  <meta name="description" content="Vitaura Gallery is a Dubai-crafted niche perfume house. Discover MARIVA and AURIS, 50ml Eau de Parfum at 120 AED. Order on WhatsApp. Your invisible signature.">
+  <meta name="description" content="Vitaura Gallery is a Dubai-crafted niche perfume house. Discover MARIVA and AURIS, 50ml Eau de Parfum at 120 AED. Order on WhatsApp.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%2308110e'/><text x='32' y='46' font-size='40' text-anchor='middle' fill='%23d9bb7c' font-family='Georgia,serif'>V</text></svg>">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Vitaura Gallery">
   <meta property="og:title" content="Vitaura Gallery · Your invisible signature">
-  <meta property="og:description" content="Dubai-crafted niche perfume. Discover MARIVA and AURIS, 50ml Eau de Parfum, 120 AED. Order on WhatsApp.">
+  <meta property="og:description" content="Dubai-crafted niche perfume. Discover MARIVA and AURIS, 50ml Eau de Parfum, 120 AED.">
   <meta property="og:image" content="og.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
     :root{
       --bg:#f7f2e8;
       --fg:#14201b;
       --mut:#5d675f;
       --acc:#8a6a2c;
-      --line:rgba(138,106,44,.32);
+      --line:rgba(138,106,44,.22);
       --card:#eee5d2;
-      --glow:rgba(184,147,74,.2);
-      --bbg:#12271f;
-      --bf:#f1dfb2;
+      --glow:rgba(184,147,74,.16);
       --serif:"Cormorant Garamond",Georgia,serif;
       --sans:Jost,"Helvetica Neue",Arial,sans-serif;
       box-sizing:border-box;
@@ -31,40 +31,35 @@
     @media (prefers-color-scheme:dark){
       :root:not([data-theme="light"]){
         --bg:#08110e;--fg:#f3ece0;--mut:#b3ada0;--acc:#d9bb7c;
-        --line:rgba(217,187,124,.26);--card:#0e1a15;--glow:rgba(217,187,124,.15);
-        --bbg:linear-gradient(135deg,#ecd9a4,#b8934a);--bf:#1a1409;
+        --line:rgba(217,187,124,.2);--card:#0e1a15;--glow:rgba(217,187,124,.1);
       }
     }
     :root[data-theme="dark"]{
       --bg:#08110e;--fg:#f3ece0;--mut:#b3ada0;--acc:#d9bb7c;
-      --line:rgba(217,187,124,.26);--card:#0e1a15;--glow:rgba(217,187,124,.15);
-      --bbg:linear-gradient(135deg,#ecd9a4,#b8934a);--bf:#1a1409;
+      --line:rgba(217,187,124,.2);--card:#0e1a15;--glow:rgba(217,187,124,.1);
     }
     *,::before,::after{box-sizing:inherit}
-    html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+    html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
     body{
       margin:0;
-      background:radial-gradient(ellipse 60% 640px at 78% 0,var(--glow),transparent 70%) no-repeat,var(--bg);
+      background:radial-gradient(ellipse 70% 70% at 80% 0,var(--glow),transparent 60%) no-repeat,var(--bg);
       color:var(--fg);
-      font:400 17px/1.75 var(--sans);
+      font:400 17px/1.7 var(--sans);
       -webkit-font-smoothing:antialiased;
-    }
-    body::before{
-      content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30;
     }
     img{max-width:100%;display:block}
     a{color:inherit;text-decoration:none}
     :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-    .wrap{max-width:1120px;margin-inline:auto;padding:0 20px}
+    .wrap{max-width:1100px;margin-inline:auto;padding:0 20px}
     .top{
       position:sticky;top:env(safe-area-inset-top,0px);z-index:50;
       background:var(--bg);border-bottom:1px solid var(--line);
     }
-    .bar{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+    .bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
     .logo{
-      font:600 20px var(--serif);letter-spacing:.5em;color:var(--acc);
+      font:500 20px var(--serif);letter-spacing:.45em;color:var(--acc);
     }
-    nav{display:flex;gap:30px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase}
+    nav{display:flex;gap:28px;font-size:11px;letter-spacing:.24em;text-transform:uppercase}
     nav a{color:var(--mut)}
     nav a:hover{color:var(--acc)}
     .btn-wa{
@@ -73,74 +68,80 @@
       padding:12px 24px;border-radius:2px;font:500 12px var(--sans);
       letter-spacing:.2em;text-transform:uppercase;
       transition:transform .25s,box-shadow .25s;
+      text-decoration:none;
     }
     .btn-wa:hover{transform:translateY(-2px);box-shadow:0 12px 32px -12px var(--acc)}
     .btn-wa svg{width:14px;height:14px;fill:var(--bf)}
     .hero{
-      display:grid;grid-template-columns:1fr 1.1fr;
-      gap:clamp(32px,6vw,88px);align-items:center;
-      padding:clamp(56px,8vw,110px) 0;
+      display:grid;grid-template-columns:1fr 1.15fr;
+      gap:clamp(40px,7vw,100px);align-items:center;
+      padding:clamp(64px,9vw,120px) 0;
     }
-    .hero>*{animation:rise 1.1s cubic-bezier(.2,.7,.2,1) both}
-    .hero>*:nth-child(2){animation-delay:.22s}
-    @keyframes rise{from{opacity:0;transform:translateY(24px)}}
+    .hero>*{animation:rise 1.2s cubic-bezier(.22,1,.24,1) both}
+    .hero>*:nth-child(2){animation-delay:.2s}
+    @keyframes rise{from{opacity:0;transform:translateY(26px)}}
     h1{
-      font:500 clamp(56px,8vw,110px)/.94 var(--serif);
-      margin:0 0 24px;letter-spacing:-.015em;line-height:1.02;
+      font:500 clamp(52px,7.5vw,100px)/.92 var(--serif);
+      margin:0 0 22px;letter-spacing:-.015em;line-height:1.02;
     }
     .lede{
-      font-size:20px;color:var(--mut);max-width:30em;margin:0 0 34px;line-height:1.6;
+      font-size:20px;color:var(--mut);max-width:30em;margin:0 0 32px;line-height:1.65;
     }
     .cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-    .hp{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .hp{display:grid;grid-template-columns:1fr 1fr;gap:22px}
     .hp figure{margin:0}
     .hp .low{margin-top:56px}
-    .hp img,.story img{
-      width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:2px;
-      outline:1px solid var(--line);outline-offset:8px;
+    .hp img{
+      width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px;
+      outline:1px solid var(--line);outline-offset:10px;
+      transition:transform .6s ease;
     }
+    .hp img:hover{transform:scale(1.02)}
     figcaption{
-      margin-top:18px;text-align:center;font:500 13.5px var(--serif);
+      margin-top:18px;text-align:center;font:500 13px var(--serif);
       letter-spacing:.5em;color:var(--acc);text-transform:uppercase;
     }
     .facts{border-block:1px solid var(--line)}
-    .facts .wrap{display:grid;grid-template-columns:repeat(3,1fr);padding:40px 0}
+    .facts .wrap{display:grid;grid-template-columns:repeat(3,1fr);padding:44px 0}
     .facts .wrap>div{text-align:center;padding:0 16px}
     .facts .wrap>div+div{border-left:1px solid var(--line)}
     .facts b{display:block;font:500 28px/1.2 var(--serif);color:var(--fg)}
     .facts span{color:var(--mut);font-size:15px}
-    section{padding:clamp(72px,10vw,140px) 0}
+    section{padding:clamp(80px,11vw,150px) 0}
     h2{
-      font:500 clamp(38px,5vw,64px)/1.05 var(--serif);
-      margin:0 0 26px;letter-spacing:-.01em;
+      font:500 clamp(36px,5vw,62px)/1.04 var(--serif);
+      margin:0 0 24px;letter-spacing:-.01em;
     }
     h2::before{
-      content:"";display:block;width:64px;height:1px;background:var(--acc);margin-bottom:24px;
+      content:"";display:block;width:56px;height:1px;background:var(--acc);margin-bottom:24px;
     }
-    .story{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(36px,6vw,96px);align-items:start}
+    .story{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,6vw,100px);align-items:start}
     .story p{margin:0 0 20px;color:var(--mut);line-height:1.7}
     .story p:first-of-type{
-      font:italic 500 clamp(26px,2.8vw,34px)/1.3 var(--serif);color:var(--fg);
+      font:italic 500 clamp(24px,2.5vw,32px)/1.3 var(--serif);color:var(--fg);
     }
-    .story img{aspect-ratio:1/1}
-    .pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
-    .pair div{border:1px solid var(--line);padding:24px}
-    .pair b{display:block;font:500 44px/1 var(--serif);color:var(--acc)}
+    .story img{
+      width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px;
+      outline:1px solid var(--line);outline-offset:10px;
+    }
+    .pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+    .pair div{border:1px solid var(--line);padding:26px}
+    .pair b{display:block;font:500 42px/1 var(--serif);color:var(--acc)}
     .pair span{color:var(--mut);font-size:15px}
     .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,60px);border-top:1px solid var(--line);padding-top:48px}
     .pillars h3{font:500 30px var(--serif);margin:0 0 10px;color:var(--acc)}
-    .pillars p{margin:0;color:var(--mut);font-size:15px;line-height:1.5}
-    .journey{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:clamp(48px,6vw,88px)}
-    .journey div{border:1px solid var(--line);padding:clamp(28px,3.6vw,48px)}
+    .pillars p{margin:0;color:var(--mut);font-size:15px;line-height:1.55}
+    .journey{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:clamp(48px,6vw,96px)}
+    .journey div{border:1px solid var(--line);padding:clamp(28px,3.5vw,48px)}
     .journey i{font:italic 500 20px var(--serif);color:var(--acc)}
-    .journey h3{font:500 38px/1.08 var(--serif);letter-spacing:.18em;margin:10px 0 12px}
+    .journey h3{font:500 38px/1.05 var(--serif);letter-spacing:.18em;margin:10px 0 12px}
     .journey p{margin:0;color:var(--mut)}
     .alt{border-top:1px solid var(--line)}
     .prod{
       display:grid;grid-template-columns:1fr 1fr;
       background:var(--pbg);color:var(--pfg);
       border:1px solid var(--pline);border-radius:2px;overflow:hidden;
-      margin-top:36px;
+      margin-top:40px;
     }
     .au{
       --pbg:linear-gradient(160deg,#17120d,#0b0806);--pfg:#f3ece0;
@@ -152,27 +153,19 @@
       --pmut:#a9c4b8;--pacc:#a6e0c6;--pbtn:linear-gradient(135deg,#bff0d8,#7fc7a6);
       --pbtnf:#08201a;--pline:rgba(166,224,198,.34);
     }
-    .prod img{width:100%;height:100%;min-height:460px;object-fit:cover}
+    .prod img{width:100%;height:100%;min-height:480px;object-fit:cover}
     .ma img{order:2;object-position:50% 52%}
     .au img{object-position:50% 50%}
-    .hp img.cut{
-      object-fit:contain;padding:8% 12%;
-      background:radial-gradient(60% 50% at 50% 40%,rgba(166,224,198,.26),transparent 70%),linear-gradient(160deg,#10372d,#08201a);
-    }
-    .prod img.cut{
-      object-fit:contain;padding:7% 14%;
-      background:radial-gradient(60% 50% at 50% 42%,rgba(166,224,198,.28),transparent 70%),linear-gradient(160deg,#10372d,#08201a);
-    }
-    .pbody{padding:clamp(32px,4.6vw,64px)}
+    .pbody{padding:clamp(34px,4.8vw,66px)}
     .prod h3{
-      font:500 clamp(46px,5.8vw,72px)/1 var(--serif);
+      font:500 clamp(44px,5.5vw,70px)/1 var(--serif);
       letter-spacing:.22em;margin:0 0 10px;
     }
     .sub{
-      color:var(--pmut);margin:0 0 24px;letter-spacing:.16em;
+      color:var(--pmut);margin:0 0 26px;letter-spacing:.16em;
       font-size:14px;text-transform:uppercase;
     }
-    .prod p{margin:0 0 26px;color:var(--pfg);font-size:16px;line-height:1.7}
+    .prod p{margin:0 0 28px;color:var(--pfg);font-size:16px;line-height:1.7}
     dl{
       margin:0 0 8px;display:grid;grid-template-columns:auto 1fr;
       gap:12px 28px;border-top:1px solid var(--pline);padding-top:26px;
@@ -180,103 +173,96 @@
     dt{color:var(--pacc);font-weight:500;font-size:14px}
     dd{margin:0;color:var(--pfg);font-size:15px}
     .price{
-      font:500 36px var(--serif);margin:26px 0;color:var(--pacc);
+      font:500 38px var(--serif);margin:28px 0;color:var(--pacc);
     }
     .prod .btn-wa{background:var(--pbtn);color:var(--pbtnf);width:100%;justify-content:center;padding:16px 24px}
     .steps{
       display:grid;grid-template-columns:repeat(3,1fr);
       gap:clamp(24px,4vw,60px);counter-reset:s;
-      margin-top:40px;
+      margin-top:44px;
     }
-    .steps div{counter-increment:s;border-top:1px solid var(--line);padding-top:26px}
+    .steps div{counter-increment:s;border-top:1px solid var(--line);padding-top:28px}
     .steps div::before{
       content:counter(s);font:500 52px/1 var(--serif);color:var(--acc);
     }
     .steps h3{font:500 28px var(--serif);margin:12px 0 8px}
     .steps p{margin:0;color:var(--mut);font-size:15px;line-height:1.6}
     .note{
-      margin:44px 0 0;padding:22px 28px;border:1px solid var(--line);
+      margin:46px 0 0;padding:24px 30px;border:1px solid var(--line);
       border-left:3px solid var(--acc);color:var(--mut);font-size:15px;
     }
     footer{
       background:var(--card);border-top:1px solid var(--line);
-      padding:80px 0 60px;
+      padding:84px 0 64px;
     }
     .fg{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start}
-    footer h2{font:500 clamp(32px,4vw,48px)/1.2 var(--serif);margin:0 0 18px}
+    footer h2{font:500 clamp(30px,4vw,46px)/1.2 var(--serif);margin:0 0 18px}
     footer p{color:var(--mut);font-size:15px;line-height:1.7;margin:0 0 22px}
     .soc{
       display:flex;flex-wrap:wrap;gap:12px 24px;
-      font:500 12.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;
+      font:500 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;
     }
     .soc a{
       color:var(--mut);border:1px solid var(--line);
       padding:12px 16px;border-radius:2px;transition:border-color .25s;
+      text-decoration:none;
     }
     .soc a:hover{border-color:var(--acc);color:var(--acc)}
     .soc span{display:block;text-transform:none;letter-spacing:.02em;font-size:14px;color:var(--mut);margin-top:3px}
     .cp{
-      margin-top:52px;padding-top:24px;border-top:1px solid var(--line);
+      margin-top:56px;padding-top:26px;border-top:1px solid var(--line);
       color:var(--mut);font-size:14px;letter-spacing:.08em;
     }
-    .gal{padding:clamp(12px,2vw,28px) 0 clamp(56px,8vw,104px)}
-    .gg{display:grid;grid-template-columns:1fr 1fr;gap:34px}
-    .gg figure{margin:0}
-    .gg img{
+    .gallery{
+      padding:clamp(12px,2vw,30px) 0 clamp(56px,8vw,104px);
+    }
+    .gallery h2{text-align:center;margin-bottom:34px}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+    .grid3 figure{margin:0}
+    .grid3 img{
       width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:2px;
       outline:1px solid var(--line);outline-offset:8px;
+      transition:transform .5s ease;
     }
-    .gg figcaption{
-      margin-top:16px;letter-spacing:.3em;font:500 13px var(--serif);color:var(--acc);
+    .grid3 img:hover{transform:scale(1.03)}
+    .grid3 figcaption{
+      margin-top:16px;letter-spacing:.3em;font:500 12.5px var(--serif);color:var(--acc);
+    }
+    .video-section{
+      padding:clamp(8px,2vw,30px) 0 clamp(64px,9vw,110px);
+    }
+    .video-section h2{text-align:center;margin-bottom:34px}
+    .video-pair{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+    .video-card{position:relative;border-radius:2px;overflow:hidden;outline:1px solid var(--line);outline-offset:8px}
+    .video-card video{
+      width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#000;
+    }
+    .video-card figcaption{
+      margin-top:14px;letter-spacing:.3em;font:500 13px var(--serif);color:var(--acc);
     }
     .quote{
       text-align:center;padding:clamp(28px,4vw,60px) 0 clamp(72px,10vw,132px);
     }
     .quote p{
-      margin:0 auto;max-width:18em;
-      font:italic 500 clamp(34px,5.2vw,66px)/1.1 var(--serif);
+      margin:0 auto;max-width:19em;
+      font:italic 500 clamp(32px,5vw,64px)/1.1 var(--serif);
       color:var(--fg);
     }
-    .vid{position:relative}
-    .vid video{
-      width:100%;aspect-ratio:4/5;object-fit:cover;display:block;
-      border-radius:2px;outline:1px solid var(--line);outline-offset:8px;background:#000;
-    }
-    .snd{
-      position:absolute;right:14px;bottom:14px;
-      background:rgba(8,17,14,.62);color:#f3ece0;
-      border:1px solid rgba(217,187,124,.5);border-radius:99px;
-      padding:8px 14px;font:500 11px var(--sans);
-      letter-spacing:.16em;text-transform:uppercase;cursor:pointer;
-      backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
-    }
-    .social-wall{display:none}
-    .social-wall.has-posts{display:block}
-    .sw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px}
-    .sw-card{
-      border:1px solid var(--line);border-radius:2px;overflow:hidden;background:var(--card);
-    }
-    .sw-card img{width:100%;aspect-ratio:4/5;object-fit:cover}
-    .sw-body{padding:18px 20px}
-    .sw-meta{
-      font:500 10.5px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--acc);
-    }
-    .sw-body p{margin:10px 0 0;color:var(--mut);font-size:15px;line-height:1.6}
     @media (max-width:820px){
-      .gg3,.gg,.hero,.story,.prod,.fg,.journey{grid-template-columns:1fr}
+      .grid3,.hero,.story,.prod,.fg,.journey,.video-pair{grid-template-columns:1fr}
       .facts .wrap,.pillars,.steps{grid-template-columns:1fr}
       .facts .wrap>div+div{border-left:0;border-top:1px solid var(--line);margin-top:26px;padding-top:26px}
       .hp .low{margin-top:32px}
-      .prod img{min-height:300px;max-height:420px}
+      .prod img{min-height:320px;max-height:440px}
       .ma img{order:0}
       .logo{letter-spacing:.4em}
       .fg{grid-template-columns:1fr;gap:32px}
-      .sw-grid{grid-template-columns:1fr}
     }
     @media (prefers-reduced-motion:reduce){
       html{scroll-behavior:auto}
       .btn-wa{transition:none}
       .hero>*{animation:none}
+      .hp img:hover,.grid3 img:hover{transform:none}
     }
   </style>
 </head>
@@ -297,6 +283,7 @@
   </header>
 
   <main id="top">
+    <!-- Hero -->
     <div class="wrap hero">
       <div>
         <h1>Your invisible signature.</h1>
@@ -310,16 +297,17 @@
       </div>
       <div class="hp">
         <figure>
-          <img data-img="Q" class="cut" alt="MARIVA Eau de Parfum, 50ml, fresh and sunlit, with a mint-green sphere cap">
+          <img src="mariva-hero.webp" alt="MARIVA Eau de Parfum, 50ml, fresh and sunlit">
           <figcaption>MARIVA</figcaption>
         </figure>
         <figure class="low">
-          <img data-img="H" alt="A hand reaching for the AURIS bottle against a deep, warm backdrop">
+          <img src="DSC03946.JPG.jpeg" alt="AURIS Eau de Parfum, 50ml, warm amber glass bottle">
           <figcaption>AURIS</figcaption>
         </figure>
       </div>
     </div>
 
+    <!-- Brand facts -->
     <div class="facts">
       <div class="wrap">
         <div><b>Crafted in Dubai</b><span>A niche house for the GCC</span></div>
@@ -328,6 +316,7 @@
       </div>
     </div>
 
+    <!-- Story -->
     <section id="story">
       <div class="wrap">
         <div class="story">
@@ -341,7 +330,7 @@
               <div><b>Aura</b><span>personal energy</span></div>
             </div>
           </div>
-          <img data-img="B" alt="MARIVA bottle beside its green and cream geometric-pattern box">
+          <img src="DSC03948.JPG.jpeg" alt="MARIVA bottle beside its green and cream geometric-pattern box">
         </div>
 
         <div class="pillars">
@@ -365,58 +354,56 @@
       </div>
     </section>
 
-    <section class="gal">
+    <!-- Campaign videos -->
+    <section class="video-section">
       <div class="wrap">
         <h2>Fragrance, in motion</h2>
-        <p style="color:var(--mut);margin-bottom:34px;font-size:16px">Two signatures. Each with its own light, character, and lasting impression.</p>
-        <div class="gg">
-          <figure>
-            <div class="vid">
-              <video src="auris-film.mp4" poster="film-auris-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="AURIS campaign film"></video>
-              <button class="snd" type="button" aria-pressed="false">Sound off</button>
-            </div>
+        <div class="video-pair">
+          <div class="video-card">
+            <video src="auris-film.mp4" poster="DSC03950.JPG.jpeg" muted loop playsinline preload="metadata" aria-label="AURIS campaign film"></video>
             <figcaption>AURIS · warm and golden</figcaption>
-          </figure>
-          <figure>
-            <div class="vid">
-              <video src="mariva-film.mp4" poster="film-mariva-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="MARIVA campaign film"></video>
-              <button class="snd" type="button" aria-pressed="false">Sound off</button>
-            </div>
+          </div>
+          <div class="video-card">
+            <video src="mariva-film.mp4" poster="DSC03954.JPG.jpeg" muted loop playsinline preload="metadata" aria-label="MARIVA campaign film"></video>
             <figcaption>MARIVA · bright and sunlit</figcaption>
-          </figure>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="gal3">
+    <!-- Gallery -->
+    <section class="gallery">
       <div class="wrap">
-        <div class="gg3">
+        <h2>Moments from Vitaura</h2>
+        <div class="grid3">
           <figure>
-            <img data-img="G1" alt="AURIS bottle standing on grey fabric against a soft backdrop">
+            <img src="DSC03950.JPG.jpeg" alt="AURIS up close">
             <figcaption>AURIS, up close</figcaption>
           </figure>
           <figure>
-            <img data-img="G2" alt="A hand holding the AURIS bottle in warm light">
+            <img src="DSC03954.JPG.jpeg" alt="AURIS bottle in hand">
             <figcaption>AURIS, in hand</figcaption>
           </figure>
           <figure>
-            <img data-img="G3" alt="AURIS bottle tilted on grey fabric with a golden line of light">
+            <img src="DSC03955.JPG.jpeg" alt="AURIS bottle in light">
             <figcaption>AURIS, in the light</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
+    <!-- Quote -->
     <section class="quote">
       <div class="wrap"><p>Elegance defined by a new perspective.</p></div>
     </section>
 
+    <!-- Collection -->
     <section id="collection" class="alt">
       <div class="wrap">
         <h2>The collection</h2>
 
         <article class="prod au">
-          <img data-img="A" alt="AURIS Eau de Parfum, 50ml bottle, warm amber glass">
+          <img src="auris-bottle.jpg" alt="AURIS Eau de Parfum, 50ml bottle, warm amber glass">
           <div class="pbody">
             <h3>AURIS</h3>
             <p class="sub">Eau de Parfum, 50ml</p>
@@ -436,7 +423,7 @@
         </article>
 
         <article class="prod ma">
-          <img data-img="K" class="cut" alt="MARIVA Eau de Parfum, 50ml bottle, fresh mint-green cap">
+          <img src="mariva-product.jpg" alt="MARIVA Eau de Parfum, 50ml bottle, fresh mint-green cap">
           <div class="pbody">
             <h3>MARIVA</h3>
             <p class="sub">Eau de Parfum, 50ml</p>
@@ -456,6 +443,7 @@
       </div>
     </section>
 
+    <!-- How to order -->
     <section id="order" class="alt">
       <div class="wrap">
         <h2>How to order</h2>
@@ -476,18 +464,6 @@
         <p class="note">
           All sales are final. We do not accept returns, so please message us on WhatsApp with any questions before you order. We're here to help you choose.
         </p>
-      </div>
-    </section>
-
-    <section class="social-wall alt" id="social-wall">
-      <div class="wrap">
-        <h2>From our world</h2>
-        <p class="lede" style="margin-bottom:0">Moments from Vitaura Gallery — composed in Dubai, shared across our channels.</p>
-        <div class="sw-grid" id="sw-grid"></div>
-        <div class="cta" style="margin-top:36px">
-          <a class="btn-wa" href="https://www.instagram.com/vitauraperfume" target="_blank" rel="noopener" style="background:transparent;color:var(--fg);border:1px solid var(--line)">Follow @vitauraperfume</a>
-          <a class="btn-wa" href="https://www.tiktok.com/@vitaura.perfume" target="_blank" rel="noopener" style="background:transparent;color:var(--fg);border:1px solid var(--line)">Follow @vitaura.perfume</a>
-        </div>
       </div>
     </section>
   </main>
@@ -515,70 +491,17 @@
   </footer>
 
   <script>
-    var I={
-      H:"hero-auris-hand.jpg",
-      A:"auris-bottle.jpg",
-      G1:"auris-up-close.jpg",
-      G2:"auris-in-hand.jpg",
-      G3:"auris-in-light.jpg",
-      B:"mariva-box.jpg",
-      K:"mariva-bottle.jpg",
-      Q:"hero-mariva-bottle.jpg"
-    };
-    document.querySelectorAll('[data-img]').forEach(function(i){i.src=I[i.dataset.img]});
-  </script>
-  <script>
     (function(){
-      var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
       var vs=[].slice.call(document.querySelectorAll('.vid video'));
       vs.forEach(function(v){
-        var b=v.parentNode.querySelector('.snd');
-        b.addEventListener('click',function(){
-          v.muted=!v.muted;
-          b.textContent=v.muted?'Sound off':'Sound on';
-          b.setAttribute('aria-pressed',String(!v.muted));
-          if(v.paused)v.play().catch(function(){});
-        });
-        if(rm){v.removeAttribute('autoplay');v.controls=true}
-      });
-      if(!rm&&'IntersectionObserver' in window){
+        if(!('IntersectionObserver' in window)){return}
         var io=new IntersectionObserver(function(es){
           es.forEach(function(e){
-            if(e.isIntersecting)e.target.play().catch(function(){});
-            else e.target.pause();
+            if(e.isIntersecting){v.play().catch(function(){})}else{v.pause()}
           });
         },{threshold:.25});
-        vs.forEach(function(v){io.observe(v)});
-      }
-    })();
-  </script>
-
-  <style>
-    #social-wall{display:none}
-    #social-wall.has-posts{display:block}
-    .sw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
-    .sw-card{border:1px solid var(--line);border-radius:2px;overflow:hidden;background:var(--card)}
-    .sw-card img{width:100%;aspect-ratio:4/5;object-fit:cover}
-    .sw-body{padding:18px 20px}
-    .sw-meta{font:500 11px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--acc)}
-    .sw-body p{margin:10px 0 0;color:var(--mut);font-size:15px;line-height:1.6}
-    @media(max-width:820px){.sw-grid{grid-template-columns:1fr}}
-  </style>
-  <script>
-    (function(){
-      function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
-      fetch('/api/feed').then(function(r){return r.ok?r.json():null}).then(function(d){
-        var posts=(d&&d.posts)||[];if(!posts.length)return;
-        var grid=document.getElementById('sw-grid');if(!grid)return;
-        posts.slice(0,6).forEach(function(p){
-          var card=document.createElement('article');card.className='sw-card';
-          var media=p.assetUrl?'<img src="'+esc(p.assetUrl)+'" alt="'+esc(p.altText||p.hook||'VITAURA')+'" loading="lazy">':'';
-          var text=(p.caption||'').split('\n')[0].slice(0,180);
-          card.innerHTML=media+'<div class="sw-body"><div class="sw-meta">'+esc(p.platform||'VITAURA')+' · '+esc(p.productName||'Vitaura')+'</div><p>'+esc(text)+'</p></div>';
-          grid.appendChild(card);
-        });
-        document.getElementById('social-wall').classList.add('has-posts');
-      }).catch(function(){});
+        io.observe(v);
+      });
     })();
   </script>
 </body>

@@ -1,475 +1,604 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>VITAURA Perfume · Dubai-Crafted Eau de Parfum</title>
-  <meta name="description" content="Discover MARIVA and AURIS, two 50ml Eau de Parfum fragrances crafted in Dubai. 120 AED each, with delivery across the UAE.">
-  <meta name="theme-color" content="#08110e">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://vitauraperfume.github.io/Vitaura-site/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2308110e'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23d9bb7c' font-family='Georgia'%3EV%3C/text%3E%3C/svg%3E">
-
+  <title>Vitaura Gallery · Your invisible signature</title>
+  <meta name="description" content="Vitaura Gallery is a Dubai-crafted niche perfume house. Discover MARIVA and AURIS, 50ml Eau de Parfum at 120 AED. Order on WhatsApp. Your invisible signature.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%2308110e'/><text x='32' y='46' font-size='40' text-anchor='middle' fill='%23d9bb7c' font-family='Georgia,serif'>V</text></svg>">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="VITAURA Perfume">
-  <meta property="og:title" content="VITAURA Perfume · Your invisible signature">
-  <meta property="og:description" content="Dubai-crafted Eau de Parfum. Discover MARIVA and AURIS, 50ml, 120 AED.">
-  <meta property="og:url" content="https://vitauraperfume.github.io/Vitaura-site/">
-  <meta property="og:image" content="https://vitauraperfume.github.io/Vitaura-site/og.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Vitaura Gallery">
+  <meta property="og:title" content="Vitaura Gallery · Your invisible signature">
+  <meta property="og:description" content="Dubai-crafted niche perfume. Discover MARIVA and AURIS, 50ml Eau de Parfum, 120 AED. Order on WhatsApp.">
+  <meta property="og:image" content="media/04_both_scents_1080x1350.jpg">
   <meta name="twitter:card" content="summary_large_image">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","name":"VITAURA Perfume","description":"A Dubai-crafted niche perfume house.","url":"https://vitauraperfume.github.io/Vitaura-site/","sameAs":["https://www.instagram.com/vitauraperfume","https://www.tiktok.com/@vitaura.perfume","https://www.facebook.com/share/18w3kVae34/","https://www.threads.com/@vitauraperfume","https://www.linkedin.com/in/vitaura-perfume-70467041b"]},
-      {"@type":"Product","name":"MARIVA Eau de Parfum","description":"Fresh lime and bergamot with juicy pineapple and cool aqua notes.","brand":{"@type":"Brand","name":"VITAURA"},"size":"50ml","offers":{"@type":"Offer","price":"120","priceCurrency":"AED","availability":"https://schema.org/InStock","url":"https://wa.me/971569566066"}},
-      {"@type":"Product","name":"AURIS Eau de Parfum","description":"Star anise and peach with orange blossom, vanilla and sandalwood.","brand":{"@type":"Brand","name":"VITAURA"},"size":"50ml","offers":{"@type":"Offer","price":"120","priceCurrency":"AED","availability":"https://schema.org/InStock","url":"https://wa.me/971569566066"}}
-    ]
-  }
-  </script>
-
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --bg:#f7f2e8; --fg:#14201b; --muted:#667069; --gold:#8a6a2c;
-      --line:rgba(138,106,44,.28); --surface:#eee5d2; --serif:"Cormorant Garamond",Georgia,serif;
+    :root{
+      --bg:#f7f2e8;
+      --fg:#14201b;
+      --mut:#5d675f;
+      --acc:#8a6a2c;
+      --line:rgba(138,106,44,.32);
+      --card:#eee5d2;
+      --glow:rgba(184,147,74,.2);
+      --bbg:#12271f;
+      --bf:#f1dfb2;
+      --serif:"Cormorant Garamond",Georgia,serif;
       --sans:Jost,"Helvetica Neue",Arial,sans-serif;
+      box-sizing:border-box;
     }
-    @media (prefers-color-scheme:dark) {
-      :root:not([data-theme="light"]) {
-        --bg:#08110e; --fg:#f5eee1; --muted:#bab4a7; --gold:#d9bb7c;
-        --line:rgba(217,187,124,.25); --surface:#101b16;
+    @media (prefers-color-scheme:dark){
+      :root:not([data-theme="light"]){
+        --bg:#08110e;--fg:#f3ece0;--mut:#b3ada0;--acc:#d9bb7c;
+        --line:rgba(217,187,124,.26);--card:#0e1a15;--glow:rgba(217,187,124,.15);
+        --bbg:linear-gradient(135deg,#ecd9a4,#b8934a);--bf:#1a1409;
       }
     }
-    :root[data-theme="dark"] {
-      --bg:#08110e; --fg:#f5eee1; --muted:#bab4a7; --gold:#d9bb7c;
-      --line:rgba(217,187,124,.25); --surface:#101b16;
+    :root[data-theme="dark"]{
+      --bg:#08110e;--fg:#f3ece0;--mut:#b3ada0;--acc:#d9bb7c;
+      --line:rgba(217,187,124,.26);--card:#0e1a15;--glow:rgba(217,187,124,.15);
+      --bbg:linear-gradient(135deg,#ecd9a4,#b8934a);--bf:#1a1409;
     }
-    :root[data-theme="light"] {
-      --bg:#f7f2e8; --fg:#14201b; --muted:#667069; --gold:#8a6a2c;
-      --line:rgba(138,106,44,.28); --surface:#eee5d2;
+    *,::before,::after{box-sizing:inherit}
+    html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+    body{
+      margin:0;
+      background:radial-gradient(ellipse 60% 640px at 78% 0,var(--glow),transparent 70%) no-repeat,var(--bg);
+      color:var(--fg);
+      font:400 17px/1.75 var(--sans);
+      -webkit-font-smoothing:antialiased;
     }
-    *,*::before,*::after { box-sizing:border-box; }
-    html { scroll-behavior:smooth; scroll-padding-top:88px; }
-    body {
-      margin:0; background:radial-gradient(ellipse 52% 560px at 82% 0,rgba(180,145,74,.14),transparent 72%),var(--bg);
-      color:var(--fg); font:400 17px/1.75 var(--sans); -webkit-font-smoothing:antialiased;
+    body::before{
+      content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30;
     }
-    img,video { display:block; max-width:100%; }
-    img { height:auto; }
-    a { color:inherit; }
-    button,input,textarea,select { font:inherit; }
-    :focus-visible { outline:2px solid var(--gold); outline-offset:4px; }
-    .wrap { width:min(1120px,calc(100% - 40px)); margin-inline:auto; }
-    .top { position:sticky; top:0; z-index:30; background:color-mix(in srgb,var(--bg) 94%,transparent); border-bottom:1px solid var(--line); backdrop-filter:blur(18px); }
-    .bar { height:74px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
-    .logo { font:600 21px/1 var(--serif); letter-spacing:.48em; text-decoration:none; color:var(--gold); }
-    nav { display:flex; align-items:center; gap:30px; }
-    nav a { position:relative; color:var(--muted); text-decoration:none; font-size:12px; letter-spacing:.16em; text-transform:uppercase; transition:.2s color; }
-    nav a::after { content:""; position:absolute; left:0; right:100%; bottom:-9px; height:1px; background:var(--gold); transition:right .25s ease; }
-    nav a:hover::after { right:0; }
-    nav a:hover { color:var(--gold); }
-    .actions { display:flex; align-items:center; gap:10px; }
-    .theme { width:40px; height:40px; border:1px solid var(--line); border-radius:50%; background:transparent; color:var(--fg); cursor:pointer; }
-    .btn {
-      display:inline-flex; min-height:48px; align-items:center; justify-content:center; border-radius:0;
-      border:1px solid transparent; background:linear-gradient(135deg,#ecd9a4,#b8934a); color:#1a1409;
-      padding:13px 28px; text-decoration:none; font:600 12px/1.2 var(--sans); letter-spacing:.16em;
-      text-transform:uppercase; transition:transform .2s,box-shadow .2s;
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+    .wrap{max-width:1120px;margin-inline:auto;padding:0 20px}
+    .top{
+      position:sticky;top:env(safe-area-inset-top,0px);z-index:50;
+      background:var(--bg);border-bottom:1px solid var(--line);
     }
-    :root:not([data-theme="dark"]) .btn { background:linear-gradient(135deg,#1c4a3b,#12271f); color:#f4e7c2; }
-    .btn:hover { transform:translateY(-2px); box-shadow:0 14px 28px -16px var(--gold); }
-    .btn-sm { min-height:40px; padding:10px 18px; }
-    .ghost { display:inline-flex; align-items:center; min-height:48px; text-decoration:none; border-bottom:1px solid var(--gold); font-size:12px; letter-spacing:.16em; text-transform:uppercase; }
-    .hero { display:grid; grid-template-columns:.92fr 1.08fr; gap:clamp(36px,7vw,90px); align-items:center; min-height:620px; padding:56px 0 72px; }
-    .eyebrow { margin:0 0 18px; color:var(--gold); font-size:12px; font-weight:600; letter-spacing:.22em; text-transform:uppercase; }
-    h1 { max-width:8em; margin:0 0 24px; font:500 clamp(58px,8vw,104px)/.88 var(--serif); letter-spacing:-.045em; text-wrap:balance; }
-    .lede { max-width:32em; margin:0 0 34px; color:var(--muted); font-size:19px; }
-    .cta { display:flex; align-items:center; flex-wrap:wrap; gap:20px 28px; }
-    .hero-media { display:grid; grid-template-columns:1fr 1fr; gap:18px; align-items:start; }
-    .hero-media figure { margin:0; }
-    .hero-media figure:last-child { margin-top:74px; }
-    .hero-media img { width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:0; outline:1px solid var(--line); outline-offset:7px; }
-    .hero-media .auris { object-position:center; }
-    figcaption { margin-top:18px; color:var(--gold); font:600 13px/1.2 var(--serif); letter-spacing:.28em; text-align:center; text-transform:uppercase; }
-    .facts { border-block:1px solid var(--line); }
-    .facts-grid { display:grid; grid-template-columns:repeat(3,1fr); }
-    .fact { min-height:132px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:24px; }
-    .fact + .fact { border-left:1px solid var(--line); }
-    .fact strong { font:500 24px/1.15 var(--serif); letter-spacing:-.01em; }
-    .fact span { margin-top:5px; color:var(--muted); font-size:14px; }
-    section { padding:clamp(72px,9vw,120px) 0; }
-    h2 { margin:0 0 28px; font:500 clamp(40px,5vw,62px)/1 var(--serif); }
-    h2::before { content:""; display:block; width:54px; height:1px; margin-bottom:22px; background:var(--gold); }
-    .story { display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(42px,8vw,100px); align-items:start; }
-    .story-copy > p { color:var(--muted); }
-    .story-copy .pullquote { max-width:28em; margin:0 0 24px; color:var(--fg); font:italic 500 clamp(26px,3vw,34px)/1.25 var(--serif); }
-    .story-image { margin:0; }
-    .story-image img { width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:0; outline:1px solid var(--line); outline-offset:7px; }
-    .names { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:30px; }
-    .name-card { border:1px solid var(--line); padding:22px; }
-    .name-card strong { display:block; color:var(--gold); font:500 40px/1 var(--serif); }
-    .name-card span { color:var(--muted); font-size:14px; }
-    .values { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; margin-top:60px; padding-top:36px; border-top:1px solid var(--line); }
-    .values h3 { margin:0 0 8px; color:var(--gold); font:500 28px/1.1 var(--serif); }
-    .values p { margin:0; color:var(--muted); }
-    .collection { border-top:1px solid var(--line); background:linear-gradient(180deg,color-mix(in srgb,var(--surface) 38%,transparent),transparent); }
-    .product-grid { display:grid; gap:26px; }
-    .product { display:grid; grid-template-columns:1fr 1fr; min-height:610px; border:1px solid var(--line); overflow:hidden; box-shadow:0 24px 60px -54px rgba(0,0,0,.8); }
-    .product:nth-child(even) .product-image { order:2; }
-    .product-image { background:#0b1712; overflow:hidden; }
-    .product-image img { width:100%; height:100%; object-fit:cover; }
-    .product.mariva .product-image img { object-position:center 32%; background:linear-gradient(160deg,#10372d,#08201a); }
-    .product-body { display:flex; flex-direction:column; justify-content:center; padding:clamp(32px,5vw,68px); }
-    .product-name { margin:0; font:500 clamp(52px,7vw,78px)/.9 var(--serif); letter-spacing:.16em; }
-    .product-name::before { display:none; }
-    .product-type { margin:14px 0 24px; color:var(--gold); font-size:12px; letter-spacing:.18em; text-transform:uppercase; }
-    .product-desc { max-width:36em; margin:0 0 24px; color:var(--muted); }
-    dl { display:grid; grid-template-columns:64px 1fr; gap:9px 20px; margin:0 0 26px; padding-top:20px; border-top:1px solid var(--line); }
-    dt { color:var(--gold); font-weight:600; }
-    dd { margin:0; color:var(--muted); }
-    .price-row { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-top:auto; }
-    .price { color:var(--gold); font:500 34px/1 var(--serif); }
-    .mood { border-top:1px solid var(--line); }
-    .mood-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
-    .mood-card { min-height:420px; display:flex; flex-direction:column; justify-content:flex-end; position:relative; overflow:hidden; border:1px solid var(--line); }
-    .mood-card img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
-    .mood-card:first-child img { object-position:center 44%; }
-    .mood-card:last-child img { object-position:center 46%; }
-    .mood-card::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,transparent 35%,rgba(5,12,9,.86)); }
-    .mood-copy { position:relative; z-index:1; padding:32px; color:#f4eee2; }
-    .mood-copy h3 { margin:0 0 4px; font:500 44px/1 var(--serif); }
-    .mood-copy p { margin:0; }
-    .order { border-top:1px solid var(--line); }
-    .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; margin-top:42px; counter-reset:step; }
-    .step { min-height:220px; border-top:1px solid var(--line); padding-top:24px; counter-increment:step; }
-    .step::before { content:"0" counter(step); color:var(--gold); font:500 44px/1 var(--serif); }
-    .step h3 { margin:18px 0 8px; font:500 27px/1.1 var(--serif); }
-    .step p { margin:0; color:var(--muted); }
-    .policy { margin:36px 0 0; padding:18px 24px; border:1px solid var(--line); border-left:2px solid var(--gold); color:var(--muted); }
-    .films { border-top:1px solid var(--line); }
-    .film-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
-    .film { position:relative; margin:0; }
-    .film-intro { max-width:38em; margin:-12px 0 38px; color:var(--muted); }
-    .film-media { position:relative; width:min(100%,380px); margin-inline:auto; }
-    .film video { width:100%; aspect-ratio:9/16; object-fit:cover; background:#000; border:1px solid var(--line); }
-    .film-toggle { position:absolute; right:14px; bottom:14px; z-index:2; border:1px solid rgba(217,187,124,.55); border-radius:99px; background:rgba(8,17,14,.72); color:#f4eee2; padding:8px 12px; cursor:pointer; font-size:11px; letter-spacing:.12em; text-transform:uppercase; }
-    .film-poster { display:block; width:max-content; margin:14px auto 0; color:var(--gold); font-size:11px; letter-spacing:.16em; text-decoration:none; text-transform:uppercase; border-bottom:1px solid var(--line); }
-    .film-poster:hover { color:var(--fg); }
-    footer { border-top:1px solid var(--line); background:var(--surface); padding:68px 0 28px; }
-    .footer-grid { display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:start; }
-    .footer-grid h2 { margin-bottom:24px; }
-    .social { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-    .social a { display:flex; min-height:64px; flex-direction:column; justify-content:center; border:1px solid var(--line); padding:10px 16px; text-decoration:none; font-size:12px; letter-spacing:.12em; text-transform:uppercase; }
-    .social span { color:var(--muted); font-size:13px; letter-spacing:0; text-transform:none; }
-    .copyright { margin-top:44px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
-    .mobile-order { display:none; }
-    .skip { position:absolute; left:-9999px; top:auto; }
-    .skip:focus { left:12px; top:12px; z-index:100; background:var(--bg); color:var(--fg); padding:10px; }
-    .reveal { opacity:1; transform:none; }
-
-    @media (max-width:820px) {
-      .wrap { width:min(100% - 32px,1120px); }
-      nav { display:none; }
-      .top .btn-sm { display:none; }
-      .hero { grid-template-columns:1fr; min-height:auto; padding:48px 0 64px; }
-      h1 { font-size:clamp(58px,19vw,82px); }
-      .hero-media { max-width:560px; }
-      .facts-grid,.values,.steps,.mood-grid,.footer-grid,.film-grid { grid-template-columns:1fr; }
-      .fact + .fact { border-left:0; border-top:1px solid var(--line); }
-      .story { grid-template-columns:1fr; }
-      .story-image { order:-1; }
-      .product { grid-template-columns:1fr; }
-      .product:nth-child(even) .product-image { order:0; }
-      .product-image { height:440px; }
-      .product-body { min-height:520px; }
-      .social { margin-top:10px; }
-      .values { gap:30px; }
-      .film { max-width:620px; }
-      body { padding-bottom:68px; }
-      .mobile-order {
-        position:fixed; left:12px; right:12px; bottom:max(12px,env(safe-area-inset-bottom)); z-index:40;
-        display:flex; min-height:56px; align-items:center; justify-content:space-between;
-        border:1px solid rgba(217,187,124,.45); background:rgba(8,17,14,.96); color:#f5eee1;
-        padding:10px 16px 10px 18px; text-decoration:none; box-shadow:0 14px 34px rgba(0,0,0,.22); backdrop-filter:blur(12px);
-      }
-      .mobile-order span { color:#d0c8ba; font-size:11px; letter-spacing:.14em; text-transform:uppercase; }
-      .mobile-order strong { font:500 22px/1 var(--serif); letter-spacing:.03em; }
+    .bar{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+    .logo{
+      font:600 20px var(--serif);letter-spacing:.5em;color:var(--acc);
     }
-    @media (max-width:520px) {
-      .bar { height:66px; }
-      .logo { font-size:18px; }
-      .hero-media { gap:12px; }
-      .hero-media figure:last-child { margin-top:42px; }
-      .cta { align-items:stretch; }
-      .cta .btn { width:100%; }
-      .cta .ghost { width:max-content; }
-      .names { grid-template-columns:1fr; }
-      .product-image { height:380px; }
-      .price-row { align-items:flex-start; flex-direction:column; }
-      .price-row .btn { width:100%; }
-      dl { grid-template-columns:58px 1fr; }
-      .social { grid-template-columns:1fr; }
+    nav{display:flex;gap:30px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase}
+    nav a{color:var(--mut)}
+    nav a:hover{color:var(--acc)}
+    .btn-wa{
+      display:inline-flex;align-items:center;gap:8px;
+      background:var(--bbg);color:var(--bf);
+      padding:12px 24px;border-radius:2px;font:500 12px var(--sans);
+      letter-spacing:.2em;text-transform:uppercase;
+      transition:transform .25s,box-shadow .25s;
     }
-    @media (prefers-reduced-motion:reduce) {
-      html { scroll-behavior:auto; }
-      *,*::before,*::after { animation:none!important; transition:none!important; }
-      .reveal { opacity:1; transform:none; }
+    .btn-wa:hover{transform:translateY(-2px);box-shadow:0 12px 32px -12px var(--acc)}
+    .btn-wa svg{width:14px;height:14px;fill:var(--bf)}
+    .hero{
+      display:grid;grid-template-columns:1fr 1.1fr;
+      gap:clamp(32px,6vw,88px);align-items:center;
+      padding:clamp(56px,8vw,110px) 0;
+    }
+    .hero>*{animation:rise 1.1s cubic-bezier(.2,.7,.2,1) both}
+    .hero>*:nth-child(2){animation-delay:.22s}
+    @keyframes rise{from{opacity:0;transform:translateY(24px)}}
+    h1{
+      font:500 clamp(56px,8vw,110px)/.94 var(--serif);
+      margin:0 0 24px;letter-spacing:-.015em;line-height:1.02;
+    }
+    .lede{
+      font-size:20px;color:var(--mut);max-width:30em;margin:0 0 34px;line-height:1.6;
+    }
+    .cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+    .hp{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .hp figure{margin:0}
+    .hp .low{margin-top:56px}
+    .hp img,.story img{
+      width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:2px;
+      outline:1px solid var(--line);outline-offset:8px;
+    }
+    figcaption{
+      margin-top:18px;text-align:center;font:500 13.5px var(--serif);
+      letter-spacing:.5em;color:var(--acc);text-transform:uppercase;
+    }
+    .facts{border-block:1px solid var(--line)}
+    .facts .wrap{display:grid;grid-template-columns:repeat(3,1fr);padding:40px 0}
+    .facts .wrap>div{text-align:center;padding:0 16px}
+    .facts .wrap>div+div{border-left:1px solid var(--line)}
+    .facts b{display:block;font:500 28px/1.2 var(--serif);color:var(--fg)}
+    .facts span{color:var(--mut);font-size:15px}
+    section{padding:clamp(72px,10vw,140px) 0}
+    h2{
+      font:500 clamp(38px,5vw,64px)/1.05 var(--serif);
+      margin:0 0 26px;letter-spacing:-.01em;
+    }
+    h2::before{
+      content:"";display:block;width:64px;height:1px;background:var(--acc);margin-bottom:24px;
+    }
+    .story{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(36px,6vw,96px);align-items:start}
+    .story p{margin:0 0 20px;color:var(--mut);line-height:1.7}
+    .story p:first-of-type{
+      font:italic 500 clamp(26px,2.8vw,34px)/1.3 var(--serif);color:var(--fg);
+    }
+    .story img{aspect-ratio:1/1}
+    .pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
+    .pair div{border:1px solid var(--line);padding:24px}
+    .pair b{display:block;font:500 44px/1 var(--serif);color:var(--acc)}
+    .pair span{color:var(--mut);font-size:15px}
+    .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,60px);border-top:1px solid var(--line);padding-top:48px}
+    .pillars h3{font:500 30px var(--serif);margin:0 0 10px;color:var(--acc)}
+    .pillars p{margin:0;color:var(--mut);font-size:15px;line-height:1.5}
+    .journey{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:clamp(48px,6vw,88px)}
+    .journey div{border:1px solid var(--line);padding:clamp(28px,3.6vw,48px)}
+    .journey i{font:italic 500 20px var(--serif);color:var(--acc)}
+    .journey h3{font:500 38px/1.08 var(--serif);letter-spacing:.18em;margin:10px 0 12px}
+    .journey p{margin:0;color:var(--mut)}
+    .alt{border-top:1px solid var(--line)}
+    .prod{
+      display:grid;grid-template-columns:1fr 1fr;
+      background:var(--pbg);color:var(--pfg);
+      border:1px solid var(--pline);border-radius:2px;overflow:hidden;
+      margin-top:36px;
+    }
+    .au{
+      --pbg:linear-gradient(160deg,#17120d,#0b0806);--pfg:#f3ece0;
+      --pmut:#b9ae9c;--pacc:#e3c07a;--pbtn:linear-gradient(135deg,#ecd9a4,#b8934a);
+      --pbtnf:#1a1409;--pline:rgba(227,192,122,.34);
+    }
+    .ma{
+      --pbg:linear-gradient(160deg,#10372d,#08201a);--pfg:#eef6f1;
+      --pmut:#a9c4b8;--pacc:#a6e0c6;--pbtn:linear-gradient(135deg,#bff0d8,#7fc7a6);
+      --pbtnf:#08201a;--pline:rgba(166,224,198,.34);
+    }
+    .prod img{width:100%;height:100%;min-height:460px;object-fit:cover}
+    .ma img{order:2;object-position:50% 52%}
+    .au img{object-position:50% 50%}
+    .hp img.cut{
+      object-fit:contain;padding:8% 12%;
+      background:radial-gradient(60% 50% at 50% 40%,rgba(166,224,198,.26),transparent 70%),linear-gradient(160deg,#10372d,#08201a);
+    }
+    .prod img.cut{
+      object-fit:contain;padding:7% 14%;
+      background:radial-gradient(60% 50% at 50% 42%,rgba(166,224,198,.28),transparent 70%),linear-gradient(160deg,#10372d,#08201a);
+    }
+    .pbody{padding:clamp(32px,4.6vw,64px)}
+    .prod h3{
+      font:500 clamp(46px,5.8vw,72px)/1 var(--serif);
+      letter-spacing:.22em;margin:0 0 10px;
+    }
+    .sub{
+      color:var(--pmut);margin:0 0 24px;letter-spacing:.16em;
+      font-size:14px;text-transform:uppercase;
+    }
+    .prod p{margin:0 0 26px;color:var(--pfg);font-size:16px;line-height:1.7}
+    dl{
+      margin:0 0 8px;display:grid;grid-template-columns:auto 1fr;
+      gap:12px 28px;border-top:1px solid var(--pline);padding-top:26px;
+    }
+    dt{color:var(--pacc);font-weight:500;font-size:14px}
+    dd{margin:0;color:var(--pfg);font-size:15px}
+    .price{
+      font:500 36px var(--serif);margin:26px 0;color:var(--pacc);
+    }
+    .prod .btn-wa{background:var(--pbtn);color:var(--pbtnf);width:100%;justify-content:center;padding:16px 24px}
+    .steps{
+      display:grid;grid-template-columns:repeat(3,1fr);
+      gap:clamp(24px,4vw,60px);counter-reset:s;
+      margin-top:40px;
+    }
+    .steps div{counter-increment:s;border-top:1px solid var(--line);padding-top:26px}
+    .steps div::before{
+      content:counter(s);font:500 52px/1 var(--serif);color:var(--acc);
+    }
+    .steps h3{font:500 28px var(--serif);margin:12px 0 8px}
+    .steps p{margin:0;color:var(--mut);font-size:15px;line-height:1.6}
+    .note{
+      margin:44px 0 0;padding:22px 28px;border:1px solid var(--line);
+      border-left:3px solid var(--acc);color:var(--mut);font-size:15px;
+    }
+    footer{
+      background:var(--card);border-top:1px solid var(--line);
+      padding:80px 0 60px;
+    }
+    .fg{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start}
+    footer h2{font:500 clamp(32px,4vw,48px)/1.2 var(--serif);margin:0 0 18px}
+    footer p{color:var(--mut);font-size:15px;line-height:1.7;margin:0 0 22px}
+    .soc{
+      display:flex;flex-wrap:wrap;gap:12px 24px;
+      font:500 12.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;
+    }
+    .soc a{
+      color:var(--mut);border:1px solid var(--line);
+      padding:12px 16px;border-radius:2px;transition:border-color .25s;
+    }
+    .soc a:hover{border-color:var(--acc);color:var(--acc)}
+    .soc span{display:block;text-transform:none;letter-spacing:.02em;font-size:14px;color:var(--mut);margin-top:3px}
+    .cp{
+      margin-top:52px;padding-top:24px;border-top:1px solid var(--line);
+      color:var(--mut);font-size:14px;letter-spacing:.08em;
+    }
+    .gal{padding:clamp(12px,2vw,28px) 0 clamp(56px,8vw,104px)}
+    .gg{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+    .gg figure{margin:0}
+    .gg img{
+      width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:2px;
+      outline:1px solid var(--line);outline-offset:8px;
+    }
+    .gg figcaption{
+      margin-top:16px;letter-spacing:.3em;font:500 13px var(--serif);color:var(--acc);
+    }
+    .quote{
+      text-align:center;padding:clamp(28px,4vw,60px) 0 clamp(72px,10vw,132px);
+    }
+    .quote p{
+      margin:0 auto;max-width:18em;
+      font:italic 500 clamp(34px,5.2vw,66px)/1.1 var(--serif);
+      color:var(--fg);
+    }
+    .vid{position:relative}
+    .vid video{
+      width:100%;aspect-ratio:4/5;object-fit:cover;display:block;
+      border-radius:2px;outline:1px solid var(--line);outline-offset:8px;background:#000;
+    }
+    .snd{
+      position:absolute;right:14px;bottom:14px;
+      background:rgba(8,17,14,.62);color:#f3ece0;
+      border:1px solid rgba(217,187,124,.5);border-radius:99px;
+      padding:8px 14px;font:500 11px var(--sans);
+      letter-spacing:.16em;text-transform:uppercase;cursor:pointer;
+      backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+    }
+    .social-wall{display:none}
+    .social-wall.has-posts{display:block}
+    .sw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px}
+    .sw-card{
+      border:1px solid var(--line);border-radius:2px;overflow:hidden;background:var(--card);
+    }
+    .sw-card img{width:100%;aspect-ratio:4/5;object-fit:cover}
+    .sw-body{padding:18px 20px}
+    .sw-meta{
+      font:500 10.5px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--acc);
+    }
+    .sw-body p{margin:10px 0 0;color:var(--mut);font-size:15px;line-height:1.6}
+    @media (max-width:820px){
+      .gg3,.gg,.hero,.story,.prod,.fg,.journey{grid-template-columns:1fr}
+      .facts .wrap,.pillars,.steps{grid-template-columns:1fr}
+      .facts .wrap>div+div{border-left:0;border-top:1px solid var(--line);margin-top:26px;padding-top:26px}
+      .hp .low{margin-top:32px}
+      .prod img{min-height:300px;max-height:420px}
+      .ma img{order:0}
+      .logo{letter-spacing:.4em}
+      .fg{grid-template-columns:1fr;gap:32px}
+      .sw-grid{grid-template-columns:1fr}
+    }
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .btn-wa{transition:none}
+      .hero>*{animation:none}
     }
   </style>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <div class="wrap bar">
-      <a class="logo" href="#main" aria-label="VITAURA home">VITAURA</a>
-      <nav aria-label="Primary navigation">
-        <a href="#story">Story</a>
-        <a href="#collection">Collection</a>
-        <a href="#order">How to order</a>
+      <a class="logo" href="#top">VITAURA GALLERY</a>
+      <nav>
+        <a href="#story">The House</a>
+        <a href="#collection">The Collection</a>
+        <a href="#order">How to Order</a>
       </nav>
-      <div class="actions">
-        <button class="theme" type="button" aria-label="Switch color theme" title="Switch color theme">◐</button>
-        <a class="btn btn-sm" href="https://wa.me/971569566066" target="_blank" rel="noopener">Order on WhatsApp</a>
-      </div>
+      <a class="btn-wa" href="https://wa.me/971569566066" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M20.504 3.265c-9.492 0-17.202 7.71-17.202 17.202 0 1.165.094 2.298.265 3.397-.443-.037-.86-.152-1.292-.374-.274-.142-.526-.326-.77-.526C.464 21.658 0 21.233 0 20.76v-.19c0-.143.01-.282.017-.423.02-.427.17-1.13.456-2.076l-.001-.014c-.04-.15-.06-.301-.06-.454 0-.244.032-.482.08-.719.118-.626.39-1.328.872-2.094a12 12 0 0 1-.182-1.43c0-.774.095-1.532.266-2.271-.092-.028-.186-.05-.278-.077-.82-.238-1.557-.631-2.167-1.154-.56-.477-1.01-1.05-1.325-1.7-.326-.67-.488-1.43-.488-2.264 0-.872.177-1.737.488-2.571.326-.872.807-1.61 1.406-2.215.47-.498 1.01-.885 1.627-1.154.644-.278 1.357-.44 2.12-.44.742 0 1.455.157 2.117.43.68.29 1.253.689 1.722 1.195.222.24.436.53.62.852.582.993 1.006 2.044 1.288 3.168q.03.125.03.254c0 .389-.047.77-.13 1.145.698-.174 1.418-.276 2.144-.276.213 0 .421.019.629.047 1.248.17 2.437.55 3.55 1.13.68.358 1.282.81 1.794 1.35.78.82 1.395 1.773 1.794 2.833.16.428.25.867.25 1.31v.19c0 .54-.063 1.06-.17 1.555-.102.47-.262.926-.476 1.364a10 10 0 0 1-.378.692c-.186.312-.384.64-.612.946-.386.52-.836.997-1.344 1.41-.36.294-.686.623-.977.984-.22.276-.412.58-.595.896-.215.37-.39.77-.542 1.177-.172.462-.307.94-.406 1.43-.056.278-.127.55-.145.826-.022.43-.01.862.016 1.295a15 15 0 0 0 .62 1.762c.097.198.177.404.287.604.326.585.72 1.123 1.195 1.584.445.433.936.804 1.485 1.107.559.307 1.16.548 1.804.72.687.181 1.394.293 2.12.293h.002c.715 0 1.41-.106 2.08-.292.666-.185 1.304-.44 1.893-.762.56-.305 1.07-.676 1.523-1.108.473-.453.897-.968 1.25-1.532.207-.33.384-.684.535-1.055.278-.684.504-1.408.67-2.16.077-.344.137-.693.17-1.047.03-.326.045-.655.045-.985 0-.28-.008-.56-.02-.838-.017-.403-.06-.802-.13-1.197a14 14 0 0 0-.26-1.218q-.006-.022-.012-.044c-2.67-11.268-14.52-18.406-25.94-16.306"/></path></svg>
+        Order on WhatsApp
+      </a>
     </div>
   </header>
 
-  <main id="main">
+  <main id="top">
+    <!-- Hero -->
     <div class="wrap hero">
       <div>
-        <p class="eyebrow">Dubai-crafted niche perfume</p>
         <h1>Your invisible signature.</h1>
-        <p class="lede">Vitaura creates fresh, modern fragrances from carefully selected oils, made to be remembered before you say a word.</p>
+        <p class="lede">
+          Vitaura Gallery is a Dubai-crafted niche perfume house. We blend carefully selected oils into clean, modern fragrances that linger before you say a word. Your scent, your energy, your signature.
+        </p>
         <div class="cta">
-          <a class="btn" href="#collection">Explore the collection</a>
-          <a class="ghost" href="#story">Discover Vitaura</a>
+          <a class="btn-wa" href="#collection">Explore the collection</a>
+          <a class="btn-wa" href="#story" style="background:transparent;color:var(--fg);border:1px solid var(--line)">Read our story</a>
         </div>
       </div>
-      <div class="hero-media" aria-label="VITAURA fragrances">
+      <div class="hp">
         <figure>
-          <img src="mariva-hero.webp" alt="MARIVA Eau de Parfum bottle in a luxury studio setting" width="1536" height="2048" fetchpriority="high">
+          <img data-img="Q" class="cut" alt="MARIVA Eau de Parfum, 50ml, fresh and sunlit, with a mint-green sphere cap">
           <figcaption>MARIVA</figcaption>
         </figure>
-        <figure>
-          <img class="auris" src="auris-campaign-box.png" alt="AURIS Eau de Parfum bottle and gift box" width="1254" height="1254" fetchpriority="high">
+        <figure class="low">
+          <img data-img="H" alt="A hand reaching for the AURIS bottle against a deep, warm backdrop">
           <figcaption>AURIS</figcaption>
         </figure>
       </div>
     </div>
 
+    <!-- Brand facts -->
     <div class="facts">
-      <div class="wrap facts-grid">
-        <div class="fact"><strong>Crafted in Dubai</strong><span>A niche house for the GCC</span></div>
-        <div class="fact"><strong>Two clear signatures</strong><span>MARIVA and AURIS</span></div>
-        <div class="fact"><strong>Delivery across the UAE</strong><span>Dubai 24h · Other emirates 24–48h</span></div>
+      <div class="wrap">
+        <div><b>Crafted in Dubai</b><span>A niche house for the GCC</span></div>
+        <div><b>Selected oils</b><span>Blended with precision</span></div>
+        <div><b>Delivery across the UAE</b><span>24h in Dubai · 24–48h in other emirates</span></div>
       </div>
     </div>
 
+    <!-- Story -->
     <section id="story">
       <div class="wrap">
         <div class="story">
-          <div class="story-copy reveal">
+          <div>
             <h2>The Vitaura story</h2>
-            <p class="pullquote">A fragrance should be an extension of your inner self.</p>
-            <p>In a world of loud, mass-produced scents, Vitaura makes something quieter and more deliberate: an intangible signature that lingers and speaks before you do.</p>
-            <p>The name joins two ideas. Vita is life. Aura is the personal energy each of us carries. Every composition is built from carefully selected oils and blended with precision to express clarity, depth and character.</p>
-            <div class="names">
-              <div class="name-card"><strong>Vita</strong><span>Life</span></div>
-              <div class="name-card"><strong>Aura</strong><span>Personal energy</span></div>
+            <p>Vitaura Gallery began with a simple belief: a fragrance should be an extension of your inner self.</p>
+            <p>In a world of loud, mass-produced scents, we set out to make something quieter and more deliberate — an intangible signature that lingers and speaks before you do.</p>
+            <p>The name joins two ideas. <em>Vita</em> is life. <em>Aura</em> is the personal energy each of us carries. Every composition is built from carefully selected oils and blended with precision to express clarity, depth, and character — with a preference for purity of scent and clean structures over excess.</p>
+            <div class="pair">
+              <div><b>Vita</b><span>life</span></div>
+              <div><b>Aura</b><span>personal energy</span></div>
             </div>
           </div>
-          <figure class="story-image reveal">
-            <img src="mariva-lifestyle.jpg" alt="MARIVA Eau de Parfum in a warm vanity setting" width="1024" height="1024">
-          </figure>
+          <img data-img="B" alt="MARIVA bottle beside its green and cream geometric-pattern box">
         </div>
-        <div class="values reveal">
-          <div><h3>Clarity</h3><p>Clean structures with nothing unnecessary.</p></div>
-          <div><h3>Depth</h3><p>Scents that unfold from the first spray to the final trace.</p></div>
-          <div><h3>Character</h3><p>Personal fragrance, never loud.</p></div>
+
+        <div class="pillars">
+          <div>
+            <h3>Clarity</h3>
+            <p>Clean structures and honest notes, with nothing unnecessary.</p>
+          </div>
+          <div>
+            <h3>Depth</h3>
+            <p>Scents that unfold from the first spray to the last trace on skin.</p>
+          </div>
+          <div>
+            <h3>Character</h3>
+            <p>Fragrances that feel personal, never loud.</p>
+          </div>
+        </div>
+
+        <div class="journey">
+          <div>
+            <i>Our first perfume</i>
+            <h3>MARIVA</h3>
+            <p>Fresh and sunlit: lime, bergamot, juicy pineapple and cool aqua notes.</p>
+          </div>
+          <div>
+            <i>Our second perfume</i>
+            <h3>AURIS</h3>
+            <p>Warm and golden: star anise, peach, orange blossom, vanilla and sandalwood.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="films" aria-label="VITAURA scent films">
+    <!-- Campaign films -->
+    <section class="gal">
       <div class="wrap">
         <h2>Fragrance, in motion</h2>
-        <p class="film-intro">Two signatures, each with its own light, character and lasting impression.</p>
-        <div class="film-grid">
-          <figure class="film reveal">
-            <div class="film-media">
-              <video src="media/auris-reel.mp4" poster="media/auris-poster.jpg" muted loop playsinline preload="metadata" aria-label="AURIS fragrance film"></video>
-              <button class="film-toggle" type="button" aria-pressed="false">Sound off</button>
+        <p style="color:var(--mut);margin-bottom:34px;font-size:16px">Two signatures. Each with its own light, character, and lasting impression.</p>
+        <div class="gg">
+          <figure>
+            <div class="vid">
+              <video src="media/auris-film.mp4" poster="media/film-auris-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="AURIS campaign film"></video>
+              <button class="snd" type="button" aria-pressed="false">Sound off</button>
             </div>
             <figcaption>AURIS · warm and golden</figcaption>
-            <a class="film-poster" href="media/auris-poster.jpg" download>Download campaign poster</a>
           </figure>
-          <figure class="film reveal">
-            <div class="film-media">
-              <video src="media/mariva-reel.mp4" poster="media/mariva-poster.jpg" muted loop playsinline preload="metadata" aria-label="MARIVA fragrance film"></video>
-              <button class="film-toggle" type="button" aria-pressed="false">Sound off</button>
+          <figure>
+            <div class="vid">
+              <video src="media/mariva-film.mp4" poster="media/film-mariva-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="MARIVA campaign film"></video>
+              <button class="snd" type="button" aria-pressed="false">Sound off</button>
             </div>
             <figcaption>MARIVA · bright and sunlit</figcaption>
-            <a class="film-poster" href="media/mariva-poster.jpg" download>Download campaign poster</a>
           </figure>
         </div>
       </div>
     </section>
 
-    <section class="mood" aria-label="The two signatures">
-      <div class="wrap mood-grid">
-        <article class="mood-card reveal">
-          <img src="DSC03962_JPG.jpeg" alt="AURIS Eau de Parfum bottle in soft studio light" width="1448" height="2576">
-          <div class="mood-copy"><h3>AURIS</h3><p>Warm · radiant · elegant</p></div>
-        </article>
-        <article class="mood-card reveal">
-          <img src="mariva-emerald.png" alt="MARIVA Eau de Parfum surrounded by mint and citrus" width="1024" height="1024">
-          <div class="mood-copy"><h3>MARIVA</h3><p>Fresh · clean · summery</p></div>
-        </article>
-      </div>
-    </section>
-
-    <section id="collection" class="collection">
+    <!-- Gallery -->
+    <section class="gal3">
       <div class="wrap">
-        <h2>The collection</h2>
-        <div class="product-grid">
-          <article class="product au reveal">
-            <div class="product-image"><img src="DSC03962_JPG.jpeg" alt="AURIS Eau de Parfum bottle in soft studio light" width="1448" height="2576"></div>
-            <div class="product-body">
-              <h3 class="product-name">AURIS</h3>
-              <p class="product-type">Eau de Parfum · 50ml</p>
-              <p class="product-desc">A warm, golden fragrance that opens bright and settles into soft, creamy depth.</p>
-              <dl>
-                <dt>Top</dt><dd>Star anise, citrus, peach</dd>
-                <dt>Heart</dt><dd>Orange blossom, ylang-ylang, jasmine, violet</dd>
-                <dt>Base</dt><dd>Vanilla, soft musk, sandalwood</dd>
-                <dt>Mood</dt><dd>Warm, radiant, elegant</dd>
-                <dt>Lasts</dt><dd>8–12 hours on skin, varies by wearer</dd>
-              </dl>
-              <div class="price-row">
-                <span class="price">120 AED</span>
-                <a class="btn" href="https://wa.me/971569566066?text=Hi%20Vitaura%2C%20I%27d%20like%20to%20order%20AURIS%20Eau%20de%20Parfum%2050ml%20%28120%20AED%29" target="_blank" rel="noopener">Order AURIS</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="product mariva reveal">
-            <div class="product-image"><img src="mariva-product-replacement.png" alt="MARIVA Eau de Parfum bottle beside its presentation box" width="1162" height="1246"></div>
-            <div class="product-body">
-              <h3 class="product-name">MARIVA</h3>
-              <p class="product-type">Eau de Parfum · 50ml</p>
-              <p class="product-desc">A bright, juicy fragrance with fresh summer energy and a clean, light finish.</p>
-              <dl>
-                <dt>Top</dt><dd>Fresh lime, bergamot, a touch of tropical fruit</dd>
-                <dt>Heart</dt><dd>Juicy pineapple, cool aqua notes</dd>
-                <dt>Base</dt><dd>Clean, light freshness with a long-lasting fruity citrus trail</dd>
-                <dt>Mood</dt><dd>Fresh, clean, summery</dd>
-              </dl>
-              <div class="price-row">
-                <span class="price">120 AED</span>
-                <a class="btn" href="https://wa.me/971569566066?text=Hi%20Vitaura%2C%20I%27d%20like%20to%20order%20MARIVA%20Eau%20de%20Parfum%2050ml%20%28120%20AED%29" target="_blank" rel="noopener">Order MARIVA</a>
-              </div>
-            </div>
-          </article>
+        <div class="gg3">
+          <figure>
+            <img data-img="G1" alt="AURIS bottle standing on grey fabric against a soft backdrop">
+            <figcaption>AURIS, up close</figcaption>
+          </figure>
+          <figure>
+            <img data-img="G2" alt="A hand holding the AURIS bottle in warm light">
+            <figcaption>AURIS, in hand</figcaption>
+          </figure>
+          <figure>
+            <img data-img="G3" alt="AURIS bottle tilted on grey fabric with a golden line of light">
+            <figcaption>AURIS, in the light</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section id="order" class="order">
+    <!-- Quote -->
+    <section class="quote">
+      <div class="wrap"><p>Elegance defined by a new perspective.</p></div>
+    </section>
+
+    <!-- Collection -->
+    <section id="collection" class="alt">
+      <div class="wrap">
+        <h2>The collection</h2>
+
+        <article class="prod au">
+          <img data-img="A" alt="AURIS Eau de Parfum, 50ml bottle, warm amber glass">
+          <div class="pbody">
+            <h3>AURIS</h3>
+            <p class="sub">Eau de Parfum, 50ml</p>
+            <p>
+              A warm, golden fragrance that opens bright and settles into soft, creamy depth. Fruity-floral spice, made to leave a glowing trail. For evenings that linger and moments that matter.
+            </p>
+            <dl>
+              <dt>Top</dt><dd>Star anise, citrus, peach</dd>
+              <dt>Heart</dt><dd>Orange blossom, ylang-ylang, jasmine, violet</dd>
+              <dt>Base</dt><dd>Vanilla, soft musk, sandalwood</dd>
+              <dt>Mood</dt><dd>Warm · radiant · elegant</dd>
+              <dt>Lasts</dt><dd>8–12 hours on skin, varies by wearer</dd>
+            </dl>
+            <div class="price">120 AED</div>
+            <a class="btn-wa" href="https://wa.me/971569566066?text=Hi%20Vitaura%20Gallery%2C%20I%27d%20like%20to%20order%20AURIS%20Eau%20de%20Parfum%2050ml%20%28120%20AED%29" target="_blank" rel="noopener">Order AURIS on WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="prod ma">
+          <img data-img="K" class="cut" alt="MARIVA Eau de Parfum, 50ml bottle, fresh mint-green cap">
+          <div class="pbody">
+            <h3>MARIVA</h3>
+            <p class="sub">Eau de Parfum, 50ml</p>
+            <p>
+              The aura of fresh niche luxury. A bright, juicy fragrance with a refreshing summer feel, finishing in a clean, light freshness. For daylight hours and sunlit skin.
+            </p>
+            <dl>
+              <dt>Top</dt><dd>Fresh lime, bergamot, a touch of tropical fruit</dd>
+              <dt>Heart</dt><dd>Juicy pineapple, cool aqua notes</dd>
+              <dt>Base</dt><dd>Clean, light freshness with a long-lasting fruity citrus trail</dd>
+              <dt>Mood</dt><dd>Fresh · clean · summery</dd>
+            </dl>
+            <div class="price">120 AED</div>
+            <a class="btn-wa" href="https://wa.me/971569566066?text=Hi%20Vitaura%20Gallery%2C%20I%27d%20like%20to%20order%20MARIVA%20Eau%20de%20Parfum%2050ml%20%28120%20AED%29" target="_blank" rel="noopener">Order MARIVA on WhatsApp</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- How to order -->
+    <section id="order" class="alt">
       <div class="wrap">
         <h2>How to order</h2>
         <div class="steps">
-          <div class="step"><h3>Choose your scent</h3><p>AURIS or MARIVA, 50ml Eau de Parfum, 120 AED each.</p></div>
-          <div class="step"><h3>Message us on WhatsApp</h3><p>Tap an order button to start a prepared message.</p></div>
-          <div class="step"><h3>Confirm delivery</h3><p>We confirm your order and arrange delivery across the UAE.</p></div>
+          <div>
+            <h3>Choose your scent</h3>
+            <p>AURIS or MARIVA, 50ml Eau de Parfum, 120 AED each.</p>
+          </div>
+          <div>
+            <h3>Message us on WhatsApp</h3>
+            <p>Tap any order button and your message is already written. We’ll reply personally.</p>
+          </div>
+          <div>
+            <h3>Confirm delivery</h3>
+            <p>We confirm your order and arrange delivery: 24 hours in Dubai, 24 to 48 hours in the other emirates.</p>
+          </div>
         </div>
-        <p class="policy"><strong>Delivery:</strong> 24 hours in Dubai; 24 to 48 hours in other emirates. <strong>Returns:</strong> All sales are final. No returns.</p>
+        <p class="note">
+          All sales are final. We do not accept returns, so please message us on WhatsApp with any questions before you order. We’re here to help you choose.
+        </p>
+      </div>
+    </section>
+
+    <!-- Social wall -->
+    <section class="social-wall alt" id="social-wall">
+      <div class="wrap">
+        <h2>From our world</h2>
+        <p class="lede" style="margin-bottom:0">Moments from Vitaura Gallery — composed in Dubai, shared across our channels.</p>
+        <div class="sw-grid" id="sw-grid"></div>
+        <div class="cta" style="margin-top:36px">
+          <a class="btn-wa" href="https://www.instagram.com/vitauraperfume" target="_blank" rel="noopener" style="background:transparent;color:var(--fg);border:1px solid var(--line)">Follow @vitauraperfume</a>
+          <a class="btn-wa" href="https://www.tiktok.com/@vitaura.perfume" target="_blank" rel="noopener" style="background:transparent;color:var(--fg);border:1px solid var(--line)">Follow @vitaura.perfume</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <a class="mobile-order" href="https://wa.me/971569566066" target="_blank" rel="noopener" aria-label="Order Vitaura on WhatsApp">
-    <span>Direct ordering</span>
-    <strong>WhatsApp ↗</strong>
-  </a>
-
   <footer>
-    <div class="wrap">
-      <div class="footer-grid">
-        <div>
-          <h2>Order or ask us anything</h2>
-          <a class="btn" href="https://wa.me/971569566066" target="_blank" rel="noopener">WhatsApp +971 56 956 6066</a>
-        </div>
-        <div class="social" aria-label="Social media">
-          <a href="https://www.instagram.com/vitauraperfume" target="_blank" rel="noopener">Instagram<span>@vitauraperfume</span></a>
-          <a href="https://www.tiktok.com/@vitaura.perfume" target="_blank" rel="noopener">TikTok<span>@vitaura.perfume</span></a>
-          <a href="https://www.facebook.com/share/18w3kVae34/" target="_blank" rel="noopener">Facebook<span>Vitaura Perfume</span></a>
-          <a href="https://www.threads.com/@vitauraperfume" target="_blank" rel="noopener">Threads<span>@vitauraperfume</span></a>
-          <a href="https://www.linkedin.com/in/vitaura-perfume-70467041b" target="_blank" rel="noopener">LinkedIn<span>Vitaura Perfume</span></a>
-          <a href="https://wa.me/971569566066" target="_blank" rel="noopener">WhatsApp<span>+971 56 956 6066</span></a>
-        </div>
+    <div class="wrap fg">
+      <div>
+        <h2>Order or ask us anything</h2>
+        <p>Have a question before you order? We’re happy to help you choose between AURIS and MARIVA.</p>
+        <a class="btn-wa" href="https://wa.me/971569566066" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M20.504 3.265c-9.492 0-17.202 7.71-17.202 17.202 0 1.165.094 2.298.265 3.397-.443-.037-.86-.152-1.292-.374-.274-.142-.526-.326-.77-.526C.464 21.658 0 21.233 0 20.76v-.19c0-.143.01-.282.017-.423.02-.427.17-1.13.456-2.076l-.001-.014c-.04-.15-.06-.301-.06-.454 0-.244.032-.482.08-.719.118-.626.39-1.328.872-2.094a12 12 0 0 1-.182-1.43c0-.774.095-1.532.266-2.271-.092-.028-.186-.05-.278-.077-.82-.238-1.557-.631-2.167-1.154-.56-.477-1.01-1.05-1.325-1.7-.326-.67-.488-1.43-.488-2.264 0-.872.177-1.737.488-2.571.326-.872.807-1.61 1.406-2.215.47-.498 1.01-.885 1.627-1.154.644-.278 1.357-.44 2.12-.44.742 0 1.455.157 2.117.43.68.29 1.253.689 1.722 1.195.222.24.436.53.62.852.582.993 1.006 2.044 1.288 3.168q.03.125.03.254c0 .389-.047.77-.13 1.145.698-.174 1.418-.276 2.144-.276.213 0 .421.019.629.047 1.248.17 2.437.55 3.55 1.13.68.358 1.282.81 1.794 1.35.78.82 1.395 1.773 1.794 2.833.16.428.25.867.25 1.31v.19c0 .54-.063 1.06-.17 1.555-.102.47-.262.926-.476 1.364a10 10 0 0 1-.378.692c-.186.312-.384.64-.612.946-.386.52-.836.997-1.344 1.41-.36.294-.686.623-.977.984-.22.276-.412.58-.595.896-.215.37-.39.77-.542 1.177-.172.462-.307.94-.406 1.43-.056.278-.127.55-.145.826-.022.43-.01.862.016 1.295a15 15 0 0 0 .62 1.762c.097.198.177.404.287.604.326.585.72 1.123 1.195 1.584.445.433.936.804 1.485 1.107.559.307 1.16.548 1.804.72.687.181 1.394.293 2.12.293h.002c.715 0 1.41-.106 2.08-.292.666-.185 1.304-.44 1.893-.762.56-.305 1.07-.676 1.523-1.108.473-.453.897-.968 1.25-1.532.207-.33.384-.684.535-1.055.278-.684.504-1.408.67-2.16.077-.344.137-.693.17-1.047.03-.326.045-.655.045-.985 0-.28-.008-.56-.02-.838-.017-.403-.06-.802-.13-1.197a14 14 0 0 0-.26-1.218q-.006-.022-.012-.044c-2.67-11.268-14.52-18.406-25.94-16.306"/></path></svg>
+          WhatsApp +971 56 956 6066
+        </a>
       </div>
-      <div class="copyright">© 2026 Vitaura Perfume, Dubai, UAE</div>
+      <div class="soc">
+        <a href="https://www.instagram.com/vitauraperfume" target="_blank" rel="noopener">Instagram<span>@vitauraperfume</span></a>
+        <a href="https://www.tiktok.com/@vitaura.perfume" target="_blank" rel="noopener">TikTok<span>@vitaura.perfume</span></a>
+        <a href="https://www.facebook.com/share/18w3kVae34/" target="_blank" rel="noopener">Facebook<span>Vitaura Gallery</span></a>
+        <a href="https://www.threads.com/@vitauraperfume" target="_blank" rel="noopener">Threads<span>@vitauraperfume</span></a>
+        <a href="https://www.linkedin.com/in/vitaura-perfume-70467041b" target="_blank" rel="noopener">LinkedIn<span>Vitaura Gallery</span></a>
+        <a href="https://wa.me/971569566066" target="_blank" rel="noopener">WhatsApp<span>+971 56 956 6066</span></a>
+      </div>
     </div>
+    <div class="cp">© 2026 Vitaura Gallery, Dubai, UAE</div>
   </footer>
 
   <script>
-    (function () {
-      var root=document.documentElement;
-      var theme=document.querySelector('.theme');
-      var stored=localStorage.getItem('vitaura-theme');
-      if(stored) root.setAttribute('data-theme',stored);
-      theme.addEventListener('click',function(){
-        var current=root.getAttribute('data-theme');
-        var systemDark=matchMedia('(prefers-color-scheme:dark)').matches;
-        var next=current ? (current==='dark'?'light':'dark') : (systemDark?'light':'dark');
-        root.setAttribute('data-theme',next);
-        localStorage.setItem('vitaura-theme',next);
-      });
-
-      var reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
-      var films=document.querySelectorAll('.film');
-      films.forEach(function(film){
-        var video=film.querySelector('video');
-        var button=film.querySelector('.film-toggle');
-        button.addEventListener('click',function(){
-          video.muted=!video.muted;
-          button.textContent=video.muted?'Sound off':'Sound on';
-          button.setAttribute('aria-pressed',String(!video.muted));
-          if(video.paused) video.play().catch(function(){});
+    var I={
+      H:"media/hero-auris-hand.jpg",
+      A:"media/auris-bottle.jpg",
+      G1:"media/auris-up-close.jpg",
+      G2:"media/auris-in-hand.jpg",
+      G3:"media/auris-in-light.jpg",
+      B:"media/mariva-box.jpg",
+      K:"media/mariva-bottle.jpg",
+      Q:"media/hero-mariva-bottle.jpg"
+    };
+    document.querySelectorAll('[data-img]').forEach(function(i){i.src=I[i.dataset.img]});
+  </script>
+  <script>
+    (function(){
+      var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+      var vs=[].slice.call(document.querySelectorAll('.vid video'));
+      vs.forEach(function(v){
+        var b=v.parentNode.querySelector('.snd');
+        b.addEventListener('click',function(){
+          v.muted=!v.muted;
+          b.textContent=v.muted?'Sound off':'Sound on';
+          b.setAttribute('aria-pressed',String(!v.muted));
+          if(v.paused)v.play().catch(function(){});
         });
-        if(reduced) video.removeAttribute('autoplay');
+        if(rm){v.removeAttribute('autoplay');v.controls=true}
       });
-
-      if(!reduced && 'IntersectionObserver' in window){
-        document.querySelectorAll('.film video').forEach(function(video){
-          var observer=new IntersectionObserver(function(entries){
-            entries.forEach(function(entry){
-              if(entry.isIntersecting) video.play().catch(function(){});
-              else video.pause();
-            });
-          },{threshold:.25});
-          observer.observe(video);
-        });
-        var revealObserver=new IntersectionObserver(function(entries){
-          entries.forEach(function(entry){
-            if(entry.isIntersecting){
-              entry.target.classList.add('visible');
-              revealObserver.unobserve(entry.target);
-            }
+      if(!rm&&'IntersectionObserver' in window){
+        var io=new IntersectionObserver(function(es){
+          es.forEach(function(e){
+            if(e.isIntersecting)e.target.play().catch(function(){});
+            else e.target.pause();
           });
-        },{threshold:.12});
-        document.querySelectorAll('.reveal').forEach(function(el){revealObserver.observe(el);});
-      }else{
-        document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');});
+        },{threshold:.25});
+        vs.forEach(function(v){io.observe(v)});
       }
-    }());
+    })();
+  </script>
+
+  <style>
+    /* Live social wall, powered by the VITAURA Content Studio */
+    #social-wall{display:none}
+    #social-wall.has-posts{display:block}
+    .sw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+    .sw-card{border:1px solid var(--line);border-radius:2px;overflow:hidden;background:var(--card)}
+    .sw-card img{width:100%;aspect-ratio:4/5;object-fit:cover}
+    .sw-body{padding:18px 20px}
+    .sw-meta{font:500 11px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--acc)}
+    .sw-body p{margin:10px 0 0;color:var(--mut);font-size:15px;line-height:1.6}
+    @media(max-width:820px){.sw-grid{grid-template-columns:1fr}}
+  </style>
+  <script>
+    (function(){
+      function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+      fetch('/api/feed').then(function(r){return r.ok?r.json():null}).then(function(d){
+        var posts=(d&&d.posts)||[];if(!posts.length)return;
+        var grid=document.getElementById('sw-grid');if(!grid)return;
+        posts.slice(0,6).forEach(function(p){
+          var card=document.createElement('article');card.className='sw-card';
+          var media=p.assetUrl?'<img src="'+esc(p.assetUrl)+'" alt="'+esc(p.altText||p.hook||'VITAURA')+'" loading="lazy">':'';
+          var text=(p.caption||'').split('\n')[0].slice(0,180);
+          card.innerHTML=media+'<div class="sw-body"><div class="sw-meta">'+esc(p.platform||'VITAURA')+' · '+esc(p.productName||'Vitaura')+'</div><p>'+esc(text)+'</p></div>';
+          grid.appendChild(card);
+        });
+        document.getElementById('social-wall').classList.add('has-posts');
+      }).catch(function(){});
+    })();
   </script>
 </body>
 </html>

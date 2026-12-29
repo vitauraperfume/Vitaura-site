@@ -2,91 +2,109 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>VITAURA Gallery | Dubai-Crafted Niche Perfume</title>
-  <meta name="description" content="VITAURA Gallery is a Dubai-crafted niche perfume house. Discover AURIS and MARIVA, 50ml Eau de Parfum at 120 AED. Order on WhatsApp.">
+  <meta name="description" content="VITAURA Gallery is a Dubai-crafted niche perfume house. Discover AURIS and MARIVA, 50ml Eau de Parfum. Order on WhatsApp.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%2308110e'/><text x='32' y='46' font-size='40' text-anchor='middle' fill='%23d9bb7c' font-family='Georgia,serif'>V</text></svg>">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="VITAURA Gallery">
   <meta property="og:title" content="VITAURA Gallery | Your Invisible Signature">
   <meta property="og:description" content="Dubai-crafted niche perfume. Discover AURIS and MARIVA, 50ml Eau de Parfum at 120 AED.">
-  <meta property="og:image" content="og.jpg">
+  <meta property="og:image" content="DSC03946.JPG.jpeg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
+    /* ===== DESIGN SYSTEM — QUIET LUXURY EDITORIAL ===== */
     :root{
-      --bg:#faf7f1;
+      --bg:#faf6f0;
       --fg:#0b0a09;
       --mut:#5d675f;
       --acc:#8a6a2c;
-      --line:rgba(138,106,44,0.2);
+      --line:rgba(138,106,44,0.16);
+      --card:#ffffff;
       --serif:"Cormorant Garamond",Georgia,serif;
-      --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+      --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
       box-sizing:border-box;
     }
     *,::before,::after{box-sizing:inherit}
-    html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px)}
+    html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
     body{
       margin:0;
       background:var(--bg);
       color:var(--fg);
       font:400 17px/1.7 var(--sans);
       -webkit-font-smoothing:antialiased;
+      overflow-x:hidden;
     }
     img{max-width:100%;display:block}
     a{color:inherit;text-decoration:none}
     :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
     .wrap{max-width:1100px;margin-inline:auto;padding:0 24px}
+    /* Hide scrollbar */
+    html::-webkit-scrollbar{width:8px}
+    html::-webkit-scrollbar-thumb{background:var(--mut);border-radius:4px}
     /* Header */
     .top{
-      position:sticky;top:env(safe-area-inset-top,0px);z-index:50;
+      position:sticky;top:env(safe-area-inset-top,0px);z-index:100;
       background:rgba(250,247,241,0.92);
-      backdrop-filter:blur(10px);
+      backdrop-filter:blur(14px);
       border-bottom:1px solid var(--line);
     }
-    .bar{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+    .bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
     .logo{
-      font:500 20px var(--serif);letter-spacing:.5em;color:var(--fg);
+      font:500 20px var(--serif);letter-spacing:.45em;color:var(--fg);
     }
-    nav{display:flex;gap:30px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase}
+    nav{display:flex;gap:28px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:500}
     nav a{color:var(--mut)}
     nav a:hover{color:var(--acc)}
     .btn-wa{
       display:inline-flex;align-items:center;gap:8px;
       background:var(--fg);color:#fff;
-      padding:12px 24px;border-radius:2px;font:500 12px var(--sans);
+      padding:11px 22px;border-radius:2px;font:500 12px var(--sans);
       letter-spacing:.2em;text-transform:uppercase;
       transition:transform .25s,background .25s;
       text-decoration:none;
     }
     .btn-wa:hover{transform:translateY(-2px);background:#222}
     .btn-wa svg{width:14px;height:14px;fill:#fff}
+    /* Mobile menu toggle */
+    .menu-toggle{display:none;background:none;border:none;color:var(--fg);font-size:20px;cursor:pointer}
     /* Hero */
     .hero{
-      padding:clamp(72px,10vw,140px) 20px clamp(110px,12vw,180px);
-      text-align:center;
+      padding:clamp(90px,12vw,170px) 20px clamp(110px,12vw,200px);
+      overflow:hidden;
       position:relative;
     }
+    .hero .wrap{display:flex;flex-direction:column;gap:clamp(40px,6vw,90px)}
     .hero-visual{
       position:relative;border-radius:2px;overflow:hidden;
-      outline:1px solid var(--line);margin-bottom:48px;
-      aspect-ratio:4/5;
+      outline:1px solid var(--line);
+      height:clamp(520px,70vw,800px);
+      box-shadow:0 40px 80px rgba(0,0,0,0.08);
     }
     .hero-visual img{width:100%;height:100%;object-fit:cover;display:block}
+    .hero-copy{
+      max-width:700px;
+      margin:0 auto;
+      text-align:center;
+    }
+    .hero-eyebrow{
+      font:500 12px var(--sans);letter-spacing:.7em;text-transform:uppercase;color:var(--acc);margin-bottom:18px;
+    }
     h1{
-      font:500 clamp(52px,7.5vw,100px)/.92 var(--serif);
-      margin:0 0 24px;letter-spacing:-.015em;line-height:1.02;
+      font:500 clamp(52px,8vw,104px)/.92 var(--serif);
+      margin:0 0 24px;letter-spacing:-.02em;line-height:1.02;
     }
     .lede{
-      font-size:20px;color:var(--mut);max-width:30em;margin:0 auto 34px;line-height:1.7;
+      font-size:20px;color:var(--mut);max-width:30em;margin:0 auto 36px;line-height:1.7;
     }
     .cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:center}
     .btn-primary{
       display:inline-flex;align-items:center;gap:10px;
       background:var(--fg);color:#fff;
-      padding:16px 32px;border-radius:2px;font:500 13px var(--sans);
+      padding:16px 34px;border-radius:2px;font:500 13px var(--sans);
       letter-spacing:.2em;text-transform:uppercase;
       transition:background .25s;
       text-decoration:none;
@@ -102,18 +120,18 @@
       text-decoration:none;
     }
     .btn-outline:hover{border-color:var(--acc);color:var(--acc)}
-    /* Section headers */
-    section{padding:clamp(80px,11vw,150px) 20px}
+    /* Sections */
+    section{padding:clamp(90px,12vw,160px) 20px}
     h2{
-      font:500 clamp(34px,5vw,58px)/1.04 var(--serif);
-      margin:0 0 10px;letter-spacing:-.01em;text-align:center;
+      font:500 clamp(36px,5vw,60px)/1.04 var(--serif);
+      margin:0 0 12px;letter-spacing:-.01em;text-align:center;
     }
     .section-sub{
-      text-align:center;color:var(--mut);font-size:16px;max-width:600px;margin:0 auto 56px;
+      text-align:center;color:var(--mut);font-size:16px;max-width:620px;margin:0 auto 64px;
     }
     .section-label{
-      font:500 12px var(--sans);letter-spacing:.5em;text-transform:uppercase;color:var(--acc);
-      text-align:center;margin-bottom:16px;
+      font:500 12px var(--sans);letter-spacing:.6em;text-transform:uppercase;color:var(--acc);
+      text-align:center;margin-bottom:18px;
     }
     /* Story */
     .story{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,6vw,100px);align-items:start}
@@ -122,7 +140,7 @@
       font:italic 500 clamp(24px,2.5vw,32px)/1.3 var(--serif);color:var(--fg);
     }
     .story img{
-      width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px;
+      width:100%;height:480px;object-fit:cover;border-radius:2px;
       outline:1px solid var(--line);outline-offset:10px;
     }
     .pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
@@ -142,7 +160,7 @@
     .prod{
       background:var(--pbg);color:var(--pfg);
       border:1px solid var(--pline);border-radius:2px;overflow:hidden;
-      min-height:520px;display:flex;flex-direction:column;
+      min-height:540px;display:flex;flex-direction:column;
     }
     .au{
       --pbg:#0f0c0a;--pfg:#f5efe8;--pmut:#b9ae9c;--pacc:#c9a66e;--pbtn:#c9a66e;--pbtnf:#0a0806;--pline:rgba(201,166,110,.2);
@@ -151,7 +169,7 @@
       --pbg:#f7f3ec;--pfg:#0a0908;--pmut:#a9a096;--pacc:#8a9a9e;--pbtn:#0a0908;--pbtnf:#f7f3ec;--pline:rgba(138,154,158,.2);
     }
     .prod-img{
-      width:100%;height:420px;object-fit:cover;display:block;
+      width:100%;height:440px;object-fit:cover;display:block;
       background:var(--pbg);
     }
     .pbody{padding:clamp(34px,4vw,60px)}
@@ -212,8 +230,9 @@
       display:flex;align-items:center;gap:10px;
       background:var(--fg);color:#fff;width:100%;justify-content:center;
       padding:16px 24px;border-radius:2px;font:500 13px var(--sans);
-      letter-spacing:.2em;text-transform:uppercase;text-decoration:none;
+      letter-spacing:.2em;text-transform:uppercase;
       transition:background .25s;
+      text-decoration:none;
     }
     .order-whatsapp:hover{background:#222}
     .order-whatsapp svg{width:14px;height:14px;fill:#fff}
@@ -243,7 +262,11 @@
       .story,.journey,.prod-wrap,.journal,.order-wrap{grid-template-columns:1fr}
       .prod{min-height:340px}
       .logo{letter-spacing:.4em}
-      .hero-visual{aspect-ratio:3/4}
+      .hero-visual{height:clamp(420px,70vw,580px)}
+      .top .bar{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:10px}
+      .nav-desktop{display:none}
+      .actions{display:none}
+      .menu-toggle{display:block}
     }
     @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
@@ -269,19 +292,22 @@
     <!-- Hero -->
     <section class="hero">
       <div class="hero-visual">
-        <img src="mariva-lifestyle.jpg" alt="VITAURA Gallery fragrance photography">
+        <img src="DSC03946.JPG.jpeg" alt="VITAURA Gallery AURIS perfume bottle">
       </div>
-      <h1>Your invisible signature.</h1>
-      <p class="lede">
-        Vitaura Gallery is a Dubai-crafted niche perfume house. We blend carefully selected oils into clean, modern fragrances that linger before you say a word.
-      </p>
-      <div class="cta">
-        <a class="btn-primary" href="#products">Explore The Collection</a>
-        <a class="btn-outline" href="#story">Read Our Story</a>
-        <a class="btn-wa" href="https://wa.me/971569566066?text=Hi%20VITAURA%20Gallery%2C%20I%27d%20like%20to%20order%20perfume" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24"><path d="M20.504 3.265c-9.492 0-17.202 7.71-17.202 17.202 0 1.165.094 2.298.265 3.397-.443-.037-.86-.152-1.292-.374-.274-.142-.526-.326-.77-.526C.464 21.658 0 21.233 0 20.76v-.19c0-.143.01-.282.017-.423.02-.427.17-1.13.456-2.076l-.001-.014c-.04-.15-.06-.301-.06-.454 0-.244.032-.482.08-.719.118-.626.39-1.328.872-2.094a12 12 0 0 1-.182-1.43c0-.774.095-1.532.266-2.271-.092-.028-.186-.05-.278-.077-.82-.238-1.557-.631-2.167-1.154-.56-.477-1.01-1.05-1.325-1.7-.326-.67-.488-1.43-.488-2.264 0-.872.177-1.737.488-2.571.326-.872.807-1.61 1.406-2.215.47-.498 1.01-.885 1.627-1.154.644-.278 1.357-.44 2.12-.44.742 0 1.455.157 2.117.43.68.29 1.253.689 1.722 1.195.222.24.436.53.62.852.582.993 1.006 2.044 1.288 3.168q.03.125.03.254c0 .389-.047.77-.13 1.145.698-.174 1.418-.276 2.144-.276.213 0 .421.019.629.047 1.248.17 2.437.55 3.55 1.13.68.358 1.282.81 1.794 1.35.78.82 1.395 1.773 1.794 2.833.16.428.25.867.25 1.31v.19c0 .54-.063 1.06-.17 1.555-.102.47-.262.926-.476 1.364a10 10 0 0 1-.378.692c-.186.312-.384.64-.612.946-.386.52-.836.997-1.344 1.41-.36.294-.686.623-.977.984-.22.276-.412.58-.595.896-.215.37-.39.77-.542 1.177-.172.462-.307.94-.406 1.43-.056.278-.127.55-.145.826-.022.43-.01.862.016 1.295a15 15 0 0 0 .62 1.762c.097.198.177.404.287.604.326.585.72 1.123 1.195 1.584.445.433.936.804 1.485 1.107.559.307 1.16.548 1.804.72.687.181 1.394.293 2.12.293h.002c.715 0 1.41-.106 2.08-.292.666-.185 1.304-.44 1.893-.762.56-.305 1.07-.676 1.523-1.108.473-.453.897-.968 1.25-1.532.207-.33.384-.684.535-1.055.278-.684.504-1.408.67-2.16.077-.344.137-.693.17-1.047.03-.326.045-.655.045-.985 0-.28-.008-.56-.02-.838-.017-.403-.06-.802-.13-1.197a14 14 0 0 0-.26-1.218q-.006-.022-.012-.044c-2.67-11.268-14.52-18.406-25.94-16.306"/></path></svg>
-          Order on WhatsApp
-        </a>
+      <div class="hero-copy">
+        <div class="hero-eyebrow">Niche Perfume House · Dubai, UAE</div>
+        <h1>Your invisible signature.</h1>
+        <p class="lede">
+          VITAURA Gallery composes small-batch Eau de Parfum from carefully selected oils — quiet, modern fragrances that linger before you say a word.
+        </p>
+        <div class="cta">
+          <a class="btn-primary" href="#products">Explore The Collection</a>
+          <a class="btn-outline" href="#story">Read Our Story</a>
+          <a class="btn-wa" href="https://wa.me/971569566066?text=Hi%20VITAURA%20Gallery%2C%20I%27d%20like%20to%20order%20perfume" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M20.504 3.265c-9.492 0-17.202 7.71-17.202 17.202 0 1.165.094 2.298.265 3.397-.443-.037-.86-.152-1.292-.374-.274-.142-.526-.326-.77-.526C.464 21.658 0 21.233 0 20.76v-.19c0-.143.01-.282.017-.423.02-.427.17-1.13.456-2.076l-.001-.014c-.04-.15-.06-.301-.06-.454 0-.244.032-.482.08-.719.118-.626.39-1.328.872-2.094a12 12 0 0 1-.182-1.43c0-.774.095-1.532.266-2.271-.092-.028-.186-.05-.278-.077-.82-.238-1.557-.631-2.167-1.154-.56-.477-1.01-1.05-1.325-1.7-.326-.67-.488-1.43-.488-2.264 0-.872.177-1.737.488-2.571.326-.872.807-1.61 1.406-2.215.47-.498 1.01-.885 1.627-1.154.644-.278 1.357-.44 2.12-.44.742 0 1.455.157 2.117.43.68.29 1.253.689 1.722 1.195.222.24.436.53.62.852.582.993 1.006 2.044 1.288 3.168q.03.125.03.254c0 .389-.047.77-.13 1.145.698-.174 1.418-.276 2.144-.276.213 0 .421.019.629.047 1.248.17 2.437.55 3.55 1.13.68.358 1.282.81 1.794 1.35.78.82 1.395 1.773 1.794 2.833.16.428.25.867.25 1.31v.19c0 .54-.063 1.06-.17 1.555-.102.47-.262.926-.476 1.364a10 10 0 0 1-.378.692c-.186.312-.384.64-.612.946-.386.52-.836.997-1.344 1.41-.36.294-.686.623-.977.984-.22.276-.412.58-.595.896-.215.37-.39.77-.542 1.177-.172.462-.307.94-.406 1.43-.056.278-.127.55-.145.826-.022.43-.01.862.016 1.295a15 15 0 0 0 .62 1.762c.097.198.177.404.287.604.326.585.72 1.123 1.195 1.584.445.433.936.804 1.485 1.107.559.307 1.16.548 1.804.72.687.181 1.394.293 2.12.293h.002c.715 0 1.41-.106 2.08-.292.666-.185 1.304-.44 1.893-.762.56-.305 1.07-.676 1.523-1.108.473-.453.897-.968 1.25-1.532.207-.33.384-.684.535-1.055.278-.684.504-1.408.67-2.16.077-.344.137-.693.17-1.047.03-.326.045-.655.045-.985 0-.28-.008-.56-.02-.838-.017-.403-.06-.802-.13-1.197a14 14 0 0 0-.26-1.218q-.006-.022-.012-.044c-2.67-11.268-14.52-18.406-25.94-16.306"/></path></svg>
+            Order on WhatsApp
+          </a>
+        </div>
       </div>
     </section>
 
@@ -297,7 +323,7 @@
           <div><b>Aura</b><span>personal energy</span></div>
         </div>
       </div>
-      <img src="01_story_brand_1080x1920.jpg" alt="VITAURA Gallery brand photography">
+      <img src="DSC03948.JPG.jpeg" alt="VITAURA Gallery brand photography">
     </section>
 
     <div class="pillars">
@@ -332,7 +358,7 @@
         <div class="prod-wrap">
           <article class="prod au">
             <div class="prod-img">
-              <img src="auris-bottle.jpg" alt="AURIS Eau de Parfum">
+              <img src="auris-bottle.jpg" alt="AURIS Eau de Parfum bottle">
             </div>
             <div class="pbody">
               <h3>AURIS</h3>
@@ -354,7 +380,7 @@
 
           <article class="prod ma">
             <div class="prod-img">
-              <img src="mariva-lifestyle.jpg" alt="MARIVA Eau de Parfum">
+              <img src="mariva-lifestyle.jpg" alt="MARIVA Eau de Parfum bottle">
             </div>
             <div class="pbody">
               <h3>MARIVA</h3>
@@ -384,7 +410,7 @@
         <p class="section-sub">Editorial notes from our atelier in Dubai.</p>
         <div class="journal-grid">
           <div class="journal-card">
-            <img src="DSC03948.JPG.jpeg" alt="Brand story">
+            <img src="DSC03948.JPG.jpeg" alt="Brand story photography">
             <div class="j-body">
               <span class="j-cat">The House</span>
               <h3 class="j-title">Vita is Life. Aura is Personal Energy.</h3>

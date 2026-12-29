@@ -1,31 +1,500 @@
-Fixed video mapping issue on Vitaura Gallery website (https://vitauraperfume.github.io/Vitaura-site/).
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>VITAURA Gallery | Dubai-Crafted Niche Perfume</title>
+  <meta name="description" content="VITAURA Gallery is a Dubai-crafted niche perfume house. Discover AURIS and MARIVA, 50ml Eau de Parfum at 120 AED. Order on WhatsApp.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%2308110e'/><text x='32' y='46' font-size='40' text-anchor='middle' fill='%23d9bb7c' font-family='Georgia,serif'>V</text></svg>">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VITAURA Gallery">
+  <meta property="og:title" content="VITAURA Gallery | Your Invisible Signature">
+  <meta property="og:description" content="Dubai-crafted niche perfume. Discover AURIS and MARIVA, 50ml Eau de Parfum at 120 AED.">
+  <meta property="og:image" content="og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#faf7f1;
+      --fg:#0b0a09;
+      --mut:#5d675f;
+      --acc:#8a6a2c;
+      --line:rgba(138,106,44,0.2);
+      --serif:"Cormorant Garamond",Georgia,serif;
+      --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+      box-sizing:border-box;
+    }
+    *,::before,::after{box-sizing:inherit}
+    html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px)}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--fg);
+      font:400 17px/1.7 var(--sans);
+      -webkit-font-smoothing:antialiased;
+    }
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+    .wrap{max-width:1100px;margin-inline:auto;padding:0 24px}
+    /* Header */
+    .top{
+      position:sticky;top:env(safe-area-inset-top,0px);z-index:50;
+      background:rgba(250,247,241,0.92);
+      backdrop-filter:blur(10px);
+      border-bottom:1px solid var(--line);
+    }
+    .bar{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+    .logo{
+      font:500 20px var(--serif);letter-spacing:.5em;color:var(--fg);
+    }
+    nav{display:flex;gap:30px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase}
+    nav a{color:var(--mut)}
+    nav a:hover{color:var(--acc)}
+    .btn-wa{
+      display:inline-flex;align-items:center;gap:8px;
+      background:var(--fg);color:#fff;
+      padding:12px 24px;border-radius:2px;font:500 12px var(--sans);
+      letter-spacing:.2em;text-transform:uppercase;
+      transition:transform .25s,background .25s;
+      text-decoration:none;
+    }
+    .btn-wa:hover{transform:translateY(-2px);background:#222}
+    .btn-wa svg{width:14px;height:14px;fill:#fff}
+    /* Hero */
+    .hero{
+      padding:clamp(72px,10vw,140px) 20px clamp(110px,12vw,180px);
+      text-align:center;
+      position:relative;
+    }
+    .hero-visual{
+      position:relative;border-radius:2px;overflow:hidden;
+      outline:1px solid var(--line);margin-bottom:48px;
+      aspect-ratio:4/5;
+    }
+    .hero-visual img{width:100%;height:100%;object-fit:cover;display:block}
+    h1{
+      font:500 clamp(52px,7.5vw,100px)/.92 var(--serif);
+      margin:0 0 24px;letter-spacing:-.015em;line-height:1.02;
+    }
+    .lede{
+      font-size:20px;color:var(--mut);max-width:30em;margin:0 auto 34px;line-height:1.7;
+    }
+    .cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:center}
+    .btn-primary{
+      display:inline-flex;align-items:center;gap:10px;
+      background:var(--fg);color:#fff;
+      padding:16px 32px;border-radius:2px;font:500 13px var(--sans);
+      letter-spacing:.2em;text-transform:uppercase;
+      transition:background .25s;
+      text-decoration:none;
+    }
+    .btn-primary:hover{background:#222}
+    .btn-outline{
+      display:inline-flex;align-items:center;gap:10px;
+      background:transparent;color:var(--fg);
+      border:1px solid var(--line);
+      padding:16px 32px;border-radius:2px;font:500 13px var(--sans);
+      letter-spacing:.2em;text-transform:uppercase;
+      transition:border-color .25s,color .25s;
+      text-decoration:none;
+    }
+    .btn-outline:hover{border-color:var(--acc);color:var(--acc)}
+    /* Section headers */
+    section{padding:clamp(80px,11vw,150px) 20px}
+    h2{
+      font:500 clamp(34px,5vw,58px)/1.04 var(--serif);
+      margin:0 0 10px;letter-spacing:-.01em;text-align:center;
+    }
+    .section-sub{
+      text-align:center;color:var(--mut);font-size:16px;max-width:600px;margin:0 auto 56px;
+    }
+    .section-label{
+      font:500 12px var(--sans);letter-spacing:.5em;text-transform:uppercase;color:var(--acc);
+      text-align:center;margin-bottom:16px;
+    }
+    /* Story */
+    .story{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,6vw,100px);align-items:start}
+    .story p{margin:0 0 20px;color:var(--mut);line-height:1.7}
+    .story p:first-of-type{
+      font:italic 500 clamp(24px,2.5vw,32px)/1.3 var(--serif);color:var(--fg);
+    }
+    .story img{
+      width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px;
+      outline:1px solid var(--line);outline-offset:10px;
+    }
+    .pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+    .pair div{border:1px solid var(--line);padding:26px}
+    .pair b{display:block;font:500 40px/1 var(--serif);color:var(--acc)}
+    .pair span{color:var(--mut);font-size:15px}
+    .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,60px);border-top:1px solid var(--line);padding-top:50px}
+    .pillars h3{font:500 28px var(--serif);margin:0 0 10px;color:var(--acc)}
+    .pillars p{margin:0;color:var(--mut);font-size:15px;line-height:1.55}
+    .journey{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:clamp(48px,6vw,96px)}
+    .journey div{border:1px solid var(--line);padding:clamp(26px,3.5vw,46px)}
+    .journey i{font:italic 500 19px var(--serif);color:var(--acc)}
+    .journey h3{font:500 36px/1.05 var(--serif);letter-spacing:.18em;margin:10px 0 12px}
+    .journey p{margin:0;color:var(--mut)}
+    /* Products */
+    .prod-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px}
+    .prod{
+      background:var(--pbg);color:var(--pfg);
+      border:1px solid var(--pline);border-radius:2px;overflow:hidden;
+      min-height:520px;display:flex;flex-direction:column;
+    }
+    .au{
+      --pbg:#0f0c0a;--pfg:#f5efe8;--pmut:#b9ae9c;--pacc:#c9a66e;--pbtn:#c9a66e;--pbtnf:#0a0806;--pline:rgba(201,166,110,.2);
+    }
+    .ma{
+      --pbg:#f7f3ec;--pfg:#0a0908;--pmut:#a9a096;--pacc:#8a9a9e;--pbtn:#0a0908;--pbtnf:#f7f3ec;--pline:rgba(138,154,158,.2);
+    }
+    .prod-img{
+      width:100%;height:420px;object-fit:cover;display:block;
+      background:var(--pbg);
+    }
+    .pbody{padding:clamp(34px,4vw,60px)}
+    .prod h3{
+      font:500 clamp(40px,5vw,64px)/1 var(--serif);
+      letter-spacing:.22em;margin:0 0 10px;
+    }
+    .sub{
+      color:var(--pmut);margin:0 0 24px;letter-spacing:.16em;
+      font-size:13px;text-transform:uppercase;
+    }
+    .prod p{margin:0 0 28px;color:var(--pfg);font-size:16px;line-height:1.7}
+    dl{
+      margin:0 0 8px;display:grid;grid-template-columns:auto 1fr;
+      gap:12px 28px;border-top:1px solid var(--pline);padding-top:26px;
+    }
+    dt{color:var(--pacc);font-weight:500;font-size:13px}
+    dd{margin:0;color:var(--pfg);font-size:15px}
+    .price{
+      font:500 36px var(--serif);margin:28px 0;color:var(--pacc);
+    }
+    .prod .btn-wa{background:var(--pbtn);color:var(--pbtnf);width:100%;justify-content:center;padding:16px 24px}
+    /* Journal */
+    .journal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+    .journal-card{border-radius:2px;overflow:hidden;outline:1px solid var(--line);background:#fff}
+    .journal-img{width:100%;height:340px;object-fit:cover;display:block}
+    .j-body{padding:24px}
+    .j-cat{font:500 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+    .j-title{font:500 20px var(--serif);margin:0 0 10px;color:var(--fg);line-height:1.2}
+    .j-excerpt{color:var(--mut);font-size:15px;line-height:1.6;margin-bottom:16px}
+    .j-read{color:var(--acc);font:500 13px var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none}
+    .j-read:hover{color:var(--fg)}
+    /* Quote */
+    .quote{
+      text-align:center;padding:clamp(28px,4vw,60px) 0 clamp(96px,10vw,140px);
+    }
+    .quote p{margin:0 auto;max-width:20em;font:italic 500 clamp(30px,5vw,60px)/1.1 var(--serif);color:var(--fg)}
+    /* Order */
+    .order-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,6vw,100px)}
+    .order-left p{margin:0 0 20px;color:var(--mut);line-height:1.7}
+    .order-left p:first-of-type{
+      font:italic 500 clamp(24px,2.5vw,32px)/1.3 var(--serif);color:var(--fg);
+    }
+    .order-steps{margin-top:34px}
+    .order-step{display:flex;gap:16px;margin-bottom:24px}
+    .step-num{
+      font:500 40px/1 var(--serif);color:var(--acc);min-width:64px;
+    }
+    .order-step div h3{font:500 22px var(--serif);margin:0 0 6px}
+    .order-step div p{margin:0;color:var(--mut);font-size:15px}
+    .order-right{
+      background:var(--card);border:1px solid var(--line);border-radius:2px;
+      padding:clamp(30px,4vw,50px);height:fit-content;
+    }
+    .order-right h3{font:500 26px var(--serif);margin:0 0 10px;color:var(--fg)}
+    .order-right p{color:var(--mut);font-size:15px;margin-bottom:26px;line-height:1.6}
+    .order-whatsapp{
+      display:flex;align-items:center;gap:10px;
+      background:var(--fg);color:#fff;width:100%;justify-content:center;
+      padding:16px 24px;border-radius:2px;font:500 13px var(--sans);
+      letter-spacing:.2em;text-transform:uppercase;text-decoration:none;
+      transition:background .25s;
+    }
+    .order-whatsapp:hover{background:#222}
+    .order-whatsapp svg{width:14px;height:14px;fill:#fff}
+    .order-note{
+      margin-top:24px;padding:18px;border:1px solid var(--line);border-radius:2px;
+      color:var(--mut);font-size:14px;line-height:1.6
+    }
+    /* Footer */
+    footer{background:#f7f4ed;border-top:1px solid var(--line);padding:96px 20px 64px}
+    .fg{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start}
+    footer h3{font:500 clamp(26px,4vw,40px)/1.2 var(--serif);margin:0 0 18px}
+    footer p{color:var(--mut);font-size:14px;line-height:1.7;margin:0 0 22px}
+    .soc{
+      display:flex;flex-wrap:wrap;gap:12px 24px;
+      font:500 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;
+    }
+    .soc a{
+      color:var(--mut);border:1px solid var(--line);
+      padding:10px 16px;border-radius:2px;transition:border-color .25s;
+      text-decoration:none;
+    }
+    .soc a:hover{border-color:var(--acc);color:var(--acc)}
+    .soc span{display:block;text-transform:none;letter-spacing:.02em;font-size:13px;color:var(--mut);margin-top:3px}
+    .cp{margin-top:64px;padding-top:28px;border-top:1px solid var(--line);color:var(--mut);font-size:13px;letter-spacing:.08em;text-align:center}
+    /* Mobile */
+    @media (max-width:820px){
+      .story,.journey,.prod-wrap,.journal,.order-wrap{grid-template-columns:1fr}
+      .prod{min-height:340px}
+      .logo{letter-spacing:.4em}
+      .hero-visual{aspect-ratio:3/4}
+    }
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="logo" href="#">VITAURA GALLERY</a>
+      <nav>
+        <a href="#story">The House</a>
+        <a href="#products">The Collection</a>
+        <a href="#journal">The Journal</a>
+        <a href="#order">How to Order</a>
+      </nav>
+      <a class="btn-wa" href="https://wa.me/971569566066" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M20.504 3.265c-9.492 0-17.202 7.71-17.202 17.202 0 1.165.094 2.298.265 3.397-.443-.037-.86-.152-1.292-.374-.274-.142-.526-.326-.77-.526C.464 21.658 0 21.233 0 20.76v-.19c0-.143.01-.282.017-.423.02-.427.17-1.13.456-2.076l-.001-.014c-.04-.15-.06-.301-.06-.454 0-.244.032-.482.08-.719.118-.626.39-1.328.872-2.094a12 12 0 0 1-.182-1.43c0-.774.095-1.532.266-2.271-.092-.028-.186-.05-.278-.077-.82-.238-1.557-.631-2.167-1.154-.56-.477-1.01-1.05-1.325-1.7-.326-.67-.488-1.43-.488-2.264 0-.872.177-1.737.488-2.571.326-.872.807-1.61 1.406-2.215.47-.498 1.01-.885 1.627-1.154.644-.278 1.357-.44 2.12-.44.742 0 1.455.157 2.117.43.68.29 1.253.689 1.722 1.195.222.24.436.53.62.852.582.993 1.006 2.044 1.288 3.168q.03.125.03.254c0 .389-.047.77-.13 1.145.698-.174 1.418-.276 2.144-.276.213 0 .421.019.629.047 1.248.17 2.437.55 3.55 1.13.68.358 1.282.81 1.794 1.35.78.82 1.395 1.773 1.794 2.833.16.428.25.867.25 1.31v.19c0 .54-.063 1.06-.17 1.555-.102.47-.262.926-.476 1.364a10 10 0 0 1-.378.692c-.186.312-.384.64-.612.946-.386.52-.836.997-1.344 1.41-.36.294-.686.623-.977.984-.22.276-.412.58-.595.896-.215.37-.39.77-.542 1.177-.172.462-.307.94-.406 1.43-.056.278-.127.55-.145.826-.022.43-.01.862.016 1.295a15 15 0 0 0 .62 1.762c.097.198.177.404.287.604.326.585.72 1.123 1.195 1.584.445.433.936.804 1.485 1.107.559.307 1.16.548 1.804.72.687.181 1.394.293 2.12.293h.002c.715 0 1.41-.106 2.08-.292.666-.185 1.304-.44 1.893-.762.56-.305 1.07-.676 1.523-1.108.473-.453.897-.968 1.25-1.532.207-.33.384-.684.535-1.055.278-.684.504-1.408.67-2.16.077-.344.137-.693.17-1.047.03-.326.045-.655.045-.985 0-.28-.008-.56-.02-.838-.017-.403-.06-.802-.13-1.197a14 14 0 0 0-.26-1.218q-.006-.022-.012-.044c-2.67-11.268-14.52-18.406-25.94-16.306"/></path></svg>
+        Order on WhatsApp
+      </a>
+    </div>
+  </header>
 
-VIDEO FIXES:
-- AURIS video: Changed from missing 'auris-film.mp4' to existing 'reel_auris_real_1080x1920.mp4'
-- MARIVA video: Continues using existing 'mariva-film.mp4'
-- Both campaign videos now play their correct scents instead of both playing MARIVA
-- AURIS poster: DSC03954.JPG.jpeg
-- MARIVA poster: DSC03950.JPG.jpeg
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-visual">
+        <img src="mariva-lifestyle.jpg" alt="VITAURA Gallery fragrance photography">
+      </div>
+      <h1>Your invisible signature.</h1>
+      <p class="lede">
+        Vitaura Gallery is a Dubai-crafted niche perfume house. We blend carefully selected oils into clean, modern fragrances that linger before you say a word.
+      </p>
+      <div class="cta">
+        <a class="btn-primary" href="#products">Explore The Collection</a>
+        <a class="btn-outline" href="#story">Read Our Story</a>
+        <a class="btn-wa" href="https://wa.me/971569566066?text=Hi%20VITAURA%20Gallery%2C%20I%27d%20like%20to%20order%20perfume" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M20.504 3.265c-9.492 0-17.202 7.71-17.202 17.202 0 1.165.094 2.298.265 3.397-.443-.037-.86-.152-1.292-.374-.274-.142-.526-.326-.77-.526C.464 21.658 0 21.233 0 20.76v-.19c0-.143.01-.282.017-.423.02-.427.17-1.13.456-2.076l-.001-.014c-.04-.15-.06-.301-.06-.454 0-.244.032-.482.08-.719.118-.626.39-1.328.872-2.094a12 12 0 0 1-.182-1.43c0-.774.095-1.532.266-2.271-.092-.028-.186-.05-.278-.077-.82-.238-1.557-.631-2.167-1.154-.56-.477-1.01-1.05-1.325-1.7-.326-.67-.488-1.43-.488-2.264 0-.872.177-1.737.488-2.571.326-.872.807-1.61 1.406-2.215.47-.498 1.01-.885 1.627-1.154.644-.278 1.357-.44 2.12-.44.742 0 1.455.157 2.117.43.68.29 1.253.689 1.722 1.195.222.24.436.53.62.852.582.993 1.006 2.044 1.288 3.168q.03.125.03.254c0 .389-.047.77-.13 1.145.698-.174 1.418-.276 2.144-.276.213 0 .421.019.629.047 1.248.17 2.437.55 3.55 1.13.68.358 1.282.81 1.794 1.35.78.82 1.395 1.773 1.794 2.833.16.428.25.867.25 1.31v.19c0 .54-.063 1.06-.17 1.555-.102.47-.262.926-.476 1.364a10 10 0 0 1-.378.692c-.186.312-.384.64-.612.946-.386.52-.836.997-1.344 1.41-.36.294-.686.623-.977.984-.22.276-.412.58-.595.896-.215.37-.39.77-.542 1.177-.172.462-.307.94-.406 1.43-.056.278-.127.55-.145.826-.022.43-.01.862.016 1.295a15 15 0 0 0 .62 1.762c.097.198.177.404.287.604.326.585.72 1.123 1.195 1.584.445.433.936.804 1.485 1.107.559.307 1.16.548 1.804.72.687.181 1.394.293 2.12.293h.002c.715 0 1.41-.106 2.08-.292.666-.185 1.304-.44 1.893-.762.56-.305 1.07-.676 1.523-1.108.473-.453.897-.968 1.25-1.532.207-.33.384-.684.535-1.055.278-.684.504-1.408.67-2.16.077-.344.137-.693.17-1.047.03-.326.045-.655.045-.985 0-.28-.008-.56-.02-.838-.017-.403-.06-.802-.13-1.197a14 14 0 0 0-.26-1.218q-.006-.022-.012-.044c-2.67-11.268-14.52-18.406-25.94-16.306"/></path></svg>
+          Order on WhatsApp
+        </a>
+      </div>
+    </section>
 
-PHOTO MAPPING (previously corrected):
-- Hero MARIVA: mariva-lifestyle.jpg (fresh/sunlit)
-- AURIS product card: auris-bottle.jpg (correct amber bottle)
-- MARIVA product card: mariva-lifestyle.jpg (correct fresh bottle)
-- Gallery: mariva-lifestyle.jpg, auris-bottle.jpg, mariva-box.jpg
-- Story: 01_story_brand_1080x1920.jpg
-- Social share image: og.jpg
+    <!-- Story -->
+    <section id="story" class="story">
+      <div>
+        <h2>The Vitaura Story</h2>
+        <p>VITAURA Gallery began with a simple belief: a fragrance should be an extension of your inner self.</p>
+        <p>In a world of loud, mass-produced scents, we set out to make something quieter and more deliberate — an intangible signature that lingers and speaks before you do.</p>
+        <p>The name joins two ideas. <em>Vita</em> is life. <em>Aura</em> is the personal energy each of us carries. Every composition is built from carefully selected oils and blended with precision to express clarity, depth, and character — with a preference for purity of scent and clean structures over excess.</p>
+        <div class="pair">
+          <div><b>Vita</b><span>life</span></div>
+          <div><b>Aura</b><span>personal energy</span></div>
+        </div>
+      </div>
+      <img src="01_story_brand_1080x1920.jpg" alt="VITAURA Gallery brand photography">
+    </section>
 
-DESIGN:
-- Professional luxury aesthetic with Cormorant Garamond + Jost typography
-- Sticky header with blurred glass effect
-- Hero section with "Your invisible signature." headline
-- Smooth scroll animations and hover states
-- Fully responsive for mobile and desktop
-- Campaign videos with hover play overlays
+    <div class="pillars">
+      <h3>Clarity</h3><p>Clean structures and honest notes, with nothing unnecessary.</p>
+    </div>
+    <div class="pillars">
+      <h3>Depth</h3><p>Scents that unfold from the first spray to the last trace on skin.</p>
+    </div>
+    <div class="pillars">
+      <h3>Character</h3><p>Fragrances that feel personal, never loud.</p>
+    </div>
 
-CONTENT:
-- Brand: Vitaura Gallery, Dubai, UAE
-- Tagline: "Your invisible signature."
-- Products: AURIS (120 AED) and MARIVA (120 AED) with full note pyramids
-- WhatsApp ordering (+971 56 956 6066)
-- Social links: Instagram, TikTok, Facebook, Threads, LinkedIn, WhatsApp
+    <div class="journey">
+      <div>
+        <i>Our first perfume</i>
+        <h3>MARIVA</h3>
+        <p>Fresh and sunlit: lime, bergamot, juicy pineapple and cool aqua notes.</p>
+      </div>
+      <div>
+        <i>Our second perfume</i>
+        <h3>AURIS</h3>
+        <p>Warm and golden: star anise, peach, orange blossom, vanilla and sandalwood.</p>
+      </div>
+    </div>
+
+    <!-- Products -->
+    <section id="products" class="products">
+      <div class="wrap">
+        <div class="section-label">The Collection</div>
+        <h2>AURIS &amp; MARIVA</h2>
+        <p class="section-sub">Two compositions. One idea: a fragrance as an extension of your inner self.</p>
+        <div class="prod-wrap">
+          <article class="prod au">
+            <div class="prod-img">
+              <img src="auris-bottle.jpg" alt="AURIS Eau de Parfum">
+            </div>
+            <div class="pbody">
+              <h3>AURIS</h3>
+              <p class="sub">Eau de Parfum, 50ml</p>
+              <p>
+                A warm, golden fragrance that opens bright and settles into soft, creamy depth. Fruity-floral spice, made to leave a glowing trail.
+              </p>
+              <dl>
+                <dt>Top</dt><dd>Star anise, citrus, peach</dd>
+                <dt>Heart</dt><dd>Orange blossom, ylang-ylang, jasmine, violet</dd>
+                <dt>Base</dt><dd>Vanilla, soft musk, sandalwood</dd>
+                <dt>Mood</dt><dd>Warm · radiant · elegant</dd>
+                <dt>Lasts</dt><dd>8–12 hours on skin</dd>
+              </dl>
+              <div class="price">120 AED</div>
+              <a class="btn-wa" href="https://wa.me/971569566066?text=Hi%20VITAURA%20Gallery%2C%20I%27d%20like%20to%20order%20AURIS%20Eau%20de%20Parfum%2050ml%20%28120%20AED%29" target="_blank" rel="noopener">Order on WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="prod ma">
+            <div class="prod-img">
+              <img src="mariva-lifestyle.jpg" alt="MARIVA Eau de Parfum">
+            </div>
+            <div class="pbody">
+              <h3>MARIVA</h3>
+              <p class="sub">Eau de Parfum, 50ml</p>
+              <p>
+                The aura of fresh niche luxury. A bright, juicy fragrance with a refreshing summer feel, finishing in a clean, light freshness.
+              </p>
+              <dl>
+                <dt>Top</dt><dd>Fresh lime, bergamot, tropical fruit</dd>
+                <dt>Heart</dt><dd>Juicy pineapple, cool aqua notes</dd>
+                <dt>Base</dt><dd>Clean, light freshness, fruity citrus trail</dd>
+                <dt>Mood</dt><dd>Fresh · clean · summery</dd>
+              </dl>
+              <div class="price">120 AED</div>
+              <a class="btn-wa" href="https://wa.me/971569566066?text=Hi%20VITAURA%20Gallery%2C%20I%27d%20like%20to%20order%20MARIVA%20Eau%20de%20Parfum%2050ml%20%28120%20AED%29" target="_blank" rel="noopener">Order on WhatsApp</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journal -->
+    <section id="journal" class="products">
+      <div class="wrap">
+        <div class="section-label">The Journal</div>
+        <h2>Moments from Vitaura</h2>
+        <p class="section-sub">Editorial notes from our atelier in Dubai.</p>
+        <div class="journal-grid">
+          <div class="journal-card">
+            <img src="DSC03948.JPG.jpeg" alt="Brand story">
+            <div class="j-body">
+              <span class="j-cat">The House</span>
+              <h3 class="j-title">Vita is Life. Aura is Personal Energy.</h3>
+              <p class="j-excerpt">The name Vitaura joins two ideas: Vita is life. Aura is the personal energy each of us carries.</p>
+              <a class="j-read" href="#story">Read more →</a>
+            </div>
+          </div>
+          <div class="journal-card">
+            <img src="03_auris_notes_1080x1350.jpg" alt="AURIS notes">
+            <div class="j-body">
+              <span class="j-cat">The Collection</span>
+              <h3 class="j-title">AURIS — Warm, Golden, Glowing</h3>
+              <p class="j-excerpt">Star anise and peach open into orange blossom, vanilla and sandalwood.</p>
+              <a class="j-read" href="#products">Read more →</a>
+            </div>
+          </div>
+          <div class="journal-card">
+            <img src="02_mariva_notes_1080x1350.jpg" alt="MARIVA notes">
+            <div class="j-body">
+              <span class="j-cat">The Collection</span>
+              <h3 class="j-title">MARIVA — Bright and Sunlit</h3>
+              <p class="j-excerpt">Fresh lime, bergamot, juicy pineapple and cool aqua notes.</p>
+              <a class="j-read" href="#products">Read more →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote -->
+    <section class="quote">
+      <p>Elegance defined by a new perspective.</p>
+    </section>
+
+    <!-- Order -->
+    <section id="order" class="products">
+      <div class="wrap order-wrap">
+        <div class="order-left">
+          <h2>How to Order</h2>
+          <p>VITAURA Gallery fragrances are available exclusively through WhatsApp. Message us to place your order or ask any question before you buy.</p>
+          <div class="order-steps">
+            <div class="order-step">
+              <div class="step-num">01</div>
+              <div>
+                <h3>Choose your scent</h3>
+                <p>AURIS or MARIVA, 50ml Eau de Parfum, 120 AED each.</p>
+              </div>
+            </div>
+            <div class="order-step">
+              <div class="step-num">02</div>
+              <div>
+                <h3>Message us on WhatsApp</h3>
+                <p>Tap the button below and your message is already written for you.</p>
+              </div>
+            </div>
+            <div class="order-step">
+              <div class="step-num">03</div>
+              <div>
+                <h3>Confirm delivery</h3>
+                <p>We confirm your order and arrange delivery: 24 hours in Dubai, 24 to 48 hours in the other emirates.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="order-right">
+          <h3>Order Now</h3>
+          <p>Message us directly on WhatsApp to place your order or ask any question.</p>
+          <a class="order-whatsapp" href="https://wa.me/971569566066?text=Hi%20VITAURA%20Gallery%2C%20I%27d%20like%20to%20order%20perfume" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M20.504 3.265c-9.492 0-17.202 7.71-17.202 17.202 0 1.165.094 2.298.265 3.397-.443-.037-.86-.152-1.292-.374-.274-.142-.526-.326-.77-.526C.464 21.658 0 21.233 0 20.76v-.19c0-.143.01-.282.017-.423.02-.427.17-1.13.456-2.076l-.001-.014c-.04-.15-.06-.301-.06-.454 0-.244.032-.482.08-.719.118-.626.39-1.328.872-2.094a12 12 0 0 1-.182-1.43c0-.774.095-1.532.266-2.271-.092-.028-.186-.05-.278-.077-.82-.238-1.557-.631-2.167-1.154-.56-.477-1.01-1.05-1.325-1.7-.326-.67-.488-1.43-.488-2.264 0-.872.177-1.737.488-2.571.326-.872.807-1.61 1.406-2.215.47-.498 1.01-.885 1.627-1.154.644-.278 1.357-.44 2.12-.44.742 0 1.455.157 2.117.43.68.29 1.253.689 1.722 1.195.222.24.436.53.62.852.582.993 1.006 2.044 1.288 3.168q.03.125.03.254c0 .389-.047.77-.13 1.145.698-.174 1.418-.276 2.144-.276.213 0 .421.019.629.047 1.248.17 2.437.55 3.55 1.13.68.358 1.282.81 1.794 1.35.78.82 1.395 1.773 1.794 2.833.16.428.25.867.25 1.31v.19c0 .54-.063 1.06-.17 1.555-.102.47-.262.926-.476 1.364a10 10 0 0 1-.378.692c-.186.312-.384.64-.612.946-.386.52-.836.997-1.344 1.41-.36.294-.686.623-.977.984-.22.276-.412.58-.595.896-.215.37-.39.77-.542 1.177-.172.462-.307.94-.406 1.43-.056.278-.127.55-.145.826-.022.43-.01.862.016 1.295a15 15 0 0 0 .62 1.762c.097.198.177.404.287.604.326.585.72 1.123 1.195 1.584.445.433.936.804 1.485 1.107.559.307 1.16.548 1.804.72.687.181 1.394.293 2.12.293h.002c.715 0 1.41-.106 2.08-.292.666-.185 1.304-.44 1.893-.762.56-.305 1.07-.676 1.523-1.108.473-.453.897-.968 1.25-1.532.207-.33.384-.684.535-1.055.278-.684.504-1.408.67-2.16.077-.344.137-.693.17-1.047.03-.326.045-.655.045-.985 0-.28-.008-.56-.02-.838-.017-.403-.06-.802-.13-1.197a14 14 0 0 0-.26-1.218q-.006-.022-.012-.044c-2.67-11.268-14.52-18.406-25.94-16.306"/></path></svg>
+            Order on WhatsApp
+          </a>
+          <div class="order-note">
+            All sales are final. We do not accept returns, so please message us on WhatsApp with any questions before you order. We're here to help you choose.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap fg">
+      <div class="foot-col">
+        <h3>VITAURA GALLERY</h3>
+        <p>Dubai-crafted niche perfume house. Vita is life. Aura is personal energy.</p>
+        <div class="soc">
+          <a href="https://www.instagram.com/vitauraperfume" target="_blank" rel="noopener">Instagram<span>@vitauraperfume</span></a>
+          <a href="https://www.tiktok.com/@vitaura.perfume" target="_blank" rel="noopener">TikTok<span>@vitaura.perfume</span></a>
+          <a href="https://www.facebook.com/share/18w3kVae34/" target="_blank" rel="noopener">Facebook<span>Vitaura Gallery</span></a>
+          <a href="https://www.threads.com/@vitauraperfume" target="_blank" rel="noopener">Threads<span>@vitauraperfume</span></a>
+          <a href="https://www.linkedin.com/in/vitaura-perfume-70467041b" target="_blank" rel="noopener">LinkedIn<span>Vitaura Gallery</span></a>
+          <a href="https://wa.me/971569566066" target="_blank" rel="noopener">WhatsApp<span>+971 56 956 6066</span></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h3>Shop</h3>
+        <a href="#products">The Collection</a>
+        <a href="#story">The House</a>
+        <a href="#journal">The Journal</a>
+        <a href="#order">How to Order</a>
+        <a href="#">Discovery Set</a>
+      </div>
+      <div class="foot-col">
+        <h3>Customer Service</h3>
+        <a href="#">Contact Us</a>
+        <a href="#">Shipping & Returns</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="cp">© 2026 VITAURA Gallery, Dubai, UAE</div>
+  </footer>
+</body>
+</html>

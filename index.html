@@ -10,7 +10,7 @@
   <meta property="og:site_name" content="VITAURA Gallery">
   <meta property="og:title" content="VITAURA Gallery | Your Invisible Signature">
   <meta property="og:description" content="Dubai-crafted niche perfume. Discover AURIS and MARIVA, 50ml Eau de Parfum at 120 AED.">
-  <meta property="og:image" content="DSC03946.JPG.jpeg">
+  <meta property="og:image" content="https://vitauraperfume.github.io/Vitaura-site/web-hero.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -266,6 +266,12 @@
       .hero-visual{height:clamp(420px,70vw,550px)}
     }
     @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+    .story img,.journal img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+    .prod-img{height:auto;aspect-ratio:4/5}
+    .prod-img img{width:100%;height:100%;object-fit:cover}
+    .films{display:grid;grid-template-columns:repeat(2,minmax(0,360px));justify-content:center;gap:clamp(14px,4vw,40px)}
+    .films video{width:100%;height:auto;aspect-ratio:9/16;background:#000;display:block}
   </style>
 </head>
 <body>
@@ -289,7 +295,7 @@
     <!-- Hero - image fully visible, nothing cut off -->
     <section class="hero">
       <div class="hero-visual">
-        <img src="DSC03946.JPG.jpeg" alt="VITAURA Gallery AURIS perfume bottle">
+        <img src="web-hero.jpg" alt="VITAURA Gallery AURIS perfume bottle">
       </div>
       <div class="hero-copy">
         <div class="hero-eyebrow">Niche Perfume House · Dubai, UAE</div>
@@ -320,7 +326,7 @@
           <div><b>Aura</b><span>personal energy</span></div>
         </div>
       </div>
-      <img src="DSC03948.JPG.jpeg" alt="VITAURA Gallery brand photography">
+      <img src="web-story.jpg" alt="VITAURA Gallery brand photography">
     </section>
 
     <div class="pillars">
@@ -355,7 +361,7 @@
         <div class="prod-wrap">
           <article class="prod au">
             <div class="prod-img">
-              <img src="auris-bottle.jpg" alt="AURIS Eau de Parfum bottle">
+              <img src="web-auris.jpg" alt="AURIS Eau de Parfum bottle">
             </div>
             <div class="pbody">
               <h3>AURIS</h3>
@@ -399,15 +405,26 @@
       </div>
     </section>
 
+    <!-- Films -->
+    <section id="films" class="products">
+      <div class="wrap">
+        <h2>AURIS and MARIVA on film</h2>
+        <div class="films">
+          <video controls muted loop playsinline preload="none" poster="web-auris-film.jpg" src="reel_auris_real_1080x1920.mp4" aria-label="AURIS film"></video>
+          <video controls muted loop playsinline preload="none" poster="web-mariva-film.jpg" src="reel_mariva_real_1080x1920.mp4" aria-label="MARIVA film"></video>
+        </div>
+      </div>
+    </section>
+
     <!-- Journal -->
     <section id="journal" class="products">
       <div class="wrap">
         <div class="section-label">The Journal</div>
         <h2>Moments from Vitaura</h2>
         <p class="section-sub">Editorial notes from our atelier in Dubai.</p>
-        <div class="journal-grid">
+        <div class="journal">
           <div class="journal-card">
-            <img src="DSC03948.JPG.jpeg" alt="Brand story photography">
+            <img src="web-house.jpg" alt="Brand story photography">
             <div class="j-body">
               <span class="j-cat">The House</span>
               <h3 class="j-title">Vita is Life. Aura is Personal Energy.</h3>

@@ -278,6 +278,38 @@
     .hero-visual{width:min(100%,800px);height:auto;aspect-ratio:1/1;margin:0 auto 40px}
     .banner{padding:0}
     .banner img{display:block;width:100%;height:auto}
+
+    /* polish */
+    html{scroll-behavior:smooth} section[id]{scroll-margin-top:84px}
+    header.top nav a, header.top .logo, header.top .btn-wa{white-space:nowrap}
+    main h2{text-align:center;font-family:var(--serif);font-weight:500;font-size:clamp(30px,4vw,46px);line-height:1.15;margin:0 0 36px}
+    .hero-visual{margin:0;width:100%;max-width:560px;justify-self:center}
+    .hero-copy{margin:0}
+    @media (min-width:900px){
+      .hero{display:grid!important;grid-template-columns:1fr 1fr;align-items:center;gap:56px;max-width:1160px;margin:0 auto;padding:56px 24px;min-height:0}
+      .hero-copy{order:-1;text-align:left}
+      .hero-copy .cta{justify-content:flex-start}
+      .hero-copy .lede{margin-left:0}
+    }
+    .story h2{text-align:left;margin-bottom:20px}
+    .pillar-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;max-width:1112px;margin:0 auto;padding:24px 24px 72px}
+    .pillar-row .pillars{display:block;margin:0;padding:20px 0 0;border:0;border-top:1px solid var(--line);text-align:left}
+    .order-left h2{text-align:left}
+    .shots,.films{max-width:1040px;margin-left:auto;margin-right:auto;padding:0 20px}
+    footer .foot-col>a{display:block;margin:0 0 10px}
+    section.story{max-width:1160px;margin-left:auto;margin-right:auto;padding-left:24px;padding-right:24px}
+    .order-left p,.order-step p{font-family:var(--sans)!important;font-style:normal!important;font-size:15px!important;color:var(--mut)!important;line-height:1.7}
+    header.top .bar{gap:14px;box-sizing:border-box;max-width:100%;padding-left:20px;padding-right:20px}
+    header.top nav{gap:18px} header.top nav a{letter-spacing:.12em}
+    header.top .logo{letter-spacing:.22em}
+    @media (max-width:980px){
+      header.top nav{display:none!important}
+      header.top .bar{justify-content:space-between;gap:10px}
+      header.top .logo{font-size:14px;letter-spacing:.14em}
+      header.top .btn-wa{font-size:10px;padding:9px 10px;letter-spacing:.08em}
+      .story{grid-template-columns:minmax(0,1fr)!important}
+    }
+    @media (max-width:899px){.hero-visual{margin:0 auto 28px}}
   </style>
 </head>
 <body>
@@ -335,6 +367,7 @@
       <img src="web-story.jpg" alt="VITAURA Gallery brand photography">
     </section>
 
+    <div class="pillar-row">
     <div class="pillars">
       <h3>Clarity</h3><p>Clean structures and honest notes, with nothing unnecessary.</p>
     </div>
@@ -344,18 +377,6 @@
     <div class="pillars">
       <h3>Character</h3><p>Fragrances that feel personal, never loud.</p>
     </div>
-
-    <div class="journey">
-      <div>
-        <i>Our first perfume</i>
-        <h3>MARIVA</h3>
-        <p>Fresh and sunlit: lime, bergamot, juicy pineapple and cool aqua notes.</p>
-      </div>
-      <div>
-        <i>Our second perfume</i>
-        <h3>AURIS</h3>
-        <p>Warm and golden: star anise, peach, orange blossom, vanilla and sandalwood.</p>
-      </div>
     </div>
 
     <!-- Products -->
@@ -548,14 +569,12 @@
         <a href="#story">The House</a>
         <a href="#journal">The Journal</a>
         <a href="#order">How to Order</a>
-        <a href="#">Discovery Set</a>
+        
       </div>
       <div class="foot-col">
         <h3>Customer Service</h3>
-        <a href="#">Contact Us</a>
-        <a href="#">Shipping & Returns</a>
-        <a href="#">Terms & Conditions</a>
-        <a href="#">Privacy Policy</a>
+        <a href="https://wa.me/971569566066" target="_blank" rel="noopener">Contact us on WhatsApp</a>
+        <a href="#order">Delivery and returns</a>
       </div>
     </div>
     <div class="cp">© 2026 VITAURA Gallery, Dubai, UAE</div>

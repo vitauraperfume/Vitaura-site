@@ -1,6 +1,6 @@
 """Make a 10-second 1080x1920 Reel from 4 REAL images (photos .jpg or cutouts .png), with text overlays. Needs ffmpeg.
 Example:
-  python tools/make_reel.py --images assets/photos/DSC03950_JPG.jpeg assets/photos/DSC03946_JPG.jpeg assets/photos/DSC03955_JPG.jpeg assets/photos/DSC03948_JPG.jpeg --tag "Warm. Golden. Unforgettable." --notes "Star anise, citrus, peach|Jasmine, ylang-ylang, violet|Vanilla, soft musk, sandalwood" --last "LASTS 8-12 HOURS" --name AURIS --out site/media/reel_auris.mp4
+  python make_reel.py --images web-auris.jpg web-auris-box.jpg web-auris-library.jpg web-house.jpg --tag "Warm. Golden. Unforgettable." --notes "Star anise, citrus, peach|Jasmine, ylang-ylang, violet|Vanilla, soft musk, sandalwood" --last "LASTS 8-12 HOURS" --name AURIS --out media/auris-reel.mp4
 """
 import argparse, os, subprocess, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

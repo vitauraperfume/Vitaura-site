@@ -1,7 +1,7 @@
 """Make a 1080x1350 poster from a REAL photo or a REAL cutout.
 Examples:
-  python tools/make_poster.py photo --image assets/photos/DSC03953_JPG.jpeg --py 0.45 --headline "Warm. Golden. Unforgettable." --sub "AURIS  ·  EAU DE PARFUM" --out site/media/post1.png
-  python tools/make_poster.py cutout --image assets/cutouts/6_1.png --headline "Fresh lime. Bergamot." --lines "A touch of tropical fruit|MARIVA  ·  THE TOP NOTES" --out site/media/post2.png
+  python make_poster.py photo --image web-auris.jpg --py 0.45 --headline "Warm. Golden. Unforgettable." --sub "AURIS  ·  EAU DE PARFUM" --out media/auris-poster.jpg
+  python make_poster.py cutout --image mariva-cutout.webp --headline "Fresh lime. Bergamot." --lines "A touch of tropical fruit|MARIVA  ·  THE TOP NOTES" --out media/mariva-poster.jpg
 """
 import argparse, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
